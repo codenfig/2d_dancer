@@ -3,6 +3,7 @@ import argparse
 import bisect
 import json
 import math
+import os
 import re
 import subprocess
 from pathlib import Path
@@ -15,8 +16,9 @@ import world
 ROOT=Path(__file__).resolve().parent
 SOURCE=ROOT.parent
 DURATION=189.949
-WIDTH,HEIGHT=1280,720
-RATE=12
+WIDTH=int(os.environ.get('TOMORROW_WIDTH','1280'))
+HEIGHT=int(os.environ.get('TOMORROW_HEIGHT','720'))
+RATE=int(os.environ.get('TOMORROW_FPS','12'))
 SUN=np.array((-.46,-.48,.75),dtype="f4")
 SUN/=np.linalg.norm(SUN)
 CUTS=((3.5,6.1,0),(18.1,21.0,1),(47.0,50.7,2),(96.0,99.0,3))
