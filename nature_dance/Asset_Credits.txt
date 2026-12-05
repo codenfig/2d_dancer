@@ -1,0 +1,20 @@
+Tomorrow in a Dressing Gown — Nature & Dance Edition
+
+Pine needle textures
+Pine Tree 01 by Rico Cilliers and Rob Tuytel, Poly Haven, CC0.
+https://polyhaven.com/a/pine_tree_01
+The needle atlas was cropped and used on procedural animated branch cards.
+
+Cars
+Five-Door Hatchback, tevy, CC0 1.0.
+https://tevy.dev/models/hatchback
+The model was imported into Blender, recolored, and animated with rolling wheels.
+
+Fox
+Low Poly Fox by PixelMannen, CC0.
+Rigging and animation by tomkranis, Creative Commons Attribution 4.0 International.
+glTF conversion by AsoboStudio and scurest.
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox
+https://creativecommons.org/licenses/by/4.0/
+The asset was imported into Blender, scaled for the scene, and its walk and run
+cycles were baked for use in the renderer.
