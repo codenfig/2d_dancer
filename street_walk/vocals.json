@@ -1,0 +1,2479 @@
+[
+  {
+    "start": 1.6399999999999992,
+    "end": 4.32,
+    "text": " I dream my fridge could read my face",
+    "words": [
+      {
+        "start": 1.6399999999999992,
+        "end": 2.44,
+        "word": " I",
+        "probability": 0.5460253953933716
+      },
+      {
+        "start": 2.44,
+        "end": 2.7,
+        "word": " dream",
+        "probability": 0.5614303350448608
+      },
+      {
+        "start": 2.7,
+        "end": 2.96,
+        "word": " my",
+        "probability": 0.9571954011917114
+      },
+      {
+        "start": 2.96,
+        "end": 3.18,
+        "word": " fridge",
+        "probability": 0.9989683628082275
+      },
+      {
+        "start": 3.18,
+        "end": 3.38,
+        "word": " could",
+        "probability": 0.9922112226486206
+      },
+      {
+        "start": 3.38,
+        "end": 3.6,
+        "word": " read",
+        "probability": 0.9972819089889526
+      },
+      {
+        "start": 3.6,
+        "end": 3.82,
+        "word": " my",
+        "probability": 0.997298538684845
+      },
+      {
+        "start": 3.82,
+        "end": 4.32,
+        "word": " face",
+        "probability": 0.9977231621742249
+      }
+    ]
+  },
+  {
+    "start": 5.199999999999999,
+    "end": 8.06,
+    "text": " And judge the groceries I chose",
+    "words": [
+      {
+        "start": 5.199999999999999,
+        "end": 6.0,
+        "word": " And",
+        "probability": 0.6524860262870789
+      },
+      {
+        "start": 6.0,
+        "end": 6.2,
+        "word": " judge",
+        "probability": 0.9885625839233398
+      },
+      {
+        "start": 6.2,
+        "end": 6.38,
+        "word": " the",
+        "probability": 0.9964970946311951
+      },
+      {
+        "start": 6.38,
+        "end": 6.84,
+        "word": " groceries",
+        "probability": 0.991431713104248
+      },
+      {
+        "start": 6.84,
+        "end": 7.28,
+        "word": " I",
+        "probability": 0.98105788230896
+      },
+      {
+        "start": 7.28,
+        "end": 8.06,
+        "word": " chose",
+        "probability": 0.9563626646995544
+      }
+    ]
+  },
+  {
+    "start": 9.0,
+    "end": 11.28,
+    "text": " It said you bought three kinds of cheese",
+    "words": [
+      {
+        "start": 9.0,
+        "end": 9.42,
+        "word": " It",
+        "probability": 0.9168682098388672
+      },
+      {
+        "start": 9.42,
+        "end": 9.66,
+        "word": " said",
+        "probability": 0.9325751662254333
+      },
+      {
+        "start": 9.66,
+        "end": 9.84,
+        "word": " you",
+        "probability": 0.9302545785903931
+      },
+      {
+        "start": 9.84,
+        "end": 10.06,
+        "word": " bought",
+        "probability": 0.9708327054977417
+      },
+      {
+        "start": 10.06,
+        "end": 10.34,
+        "word": " three",
+        "probability": 0.8848090171813965
+      },
+      {
+        "start": 10.34,
+        "end": 10.62,
+        "word": " kinds",
+        "probability": 0.9943373799324036
+      },
+      {
+        "start": 10.62,
+        "end": 10.8,
+        "word": " of",
+        "probability": 0.9942902326583862
+      },
+      {
+        "start": 10.8,
+        "end": 11.28,
+        "word": " cheese",
+        "probability": 0.9934030175209045
+      }
+    ]
+  },
+  {
+    "start": 12.0,
+    "end": 14.74,
+    "text": " Perhaps let one of those things go",
+    "words": [
+      {
+        "start": 11.86,
+        "end": 12.26,
+        "word": " Perhaps",
+        "probability": 0.9589375257492065
+      },
+      {
+        "start": 12.26,
+        "end": 12.5,
+        "word": " let",
+        "probability": 0.9776443839073181
+      },
+      {
+        "start": 12.5,
+        "end": 12.84,
+        "word": " one",
+        "probability": 0.9971613883972168
+      },
+      {
+        "start": 12.84,
+        "end": 13.16,
+        "word": " of",
+        "probability": 0.9912275671958923
+      },
+      {
+        "start": 13.16,
+        "end": 13.56,
+        "word": " those",
+        "probability": 0.9961479902267456
+      },
+      {
+        "start": 13.56,
+        "end": 13.96,
+        "word": " things",
+        "probability": 0.9967832565307617
+      },
+      {
+        "start": 13.96,
+        "end": 14.74,
+        "word": " go",
+        "probability": 0.9967691898345947
+      }
+    ]
+  },
+  {
+    "start": 15.579999999999998,
+    "end": 18.44,
+    "text": " My toaster asked me for a password",
+    "words": [
+      {
+        "start": 15.579999999999998,
+        "end": 16.38,
+        "word": " My",
+        "probability": 0.9075481295585632
+      },
+      {
+        "start": 16.38,
+        "end": 16.78,
+        "word": " toaster",
+        "probability": 0.9971063137054443
+      },
+      {
+        "start": 16.78,
+        "end": 17.06,
+        "word": " asked",
+        "probability": 0.9822843074798584
+      },
+      {
+        "start": 17.06,
+        "end": 17.28,
+        "word": " me",
+        "probability": 0.9909862279891968
+      },
+      {
+        "start": 17.28,
+        "end": 17.52,
+        "word": " for",
+        "probability": 0.9986003041267395
+      },
+      {
+        "start": 17.52,
+        "end": 17.8,
+        "word": " a",
+        "probability": 0.9969814419746399
+      },
+      {
+        "start": 17.8,
+        "end": 18.44,
+        "word": " password",
+        "probability": 0.9839514493942261
+      }
+    ]
+  },
+  {
+    "start": 19.0,
+    "end": 22.52,
+    "text": " Then displayed a tiny pie chart",
+    "words": [
+      {
+        "start": 19.0,
+        "end": 19.96,
+        "word": " Then",
+        "probability": 0.9422022104263306
+      },
+      {
+        "start": 19.96,
+        "end": 20.54,
+        "word": " displayed",
+        "probability": 0.9929181933403015
+      },
+      {
+        "start": 20.54,
+        "end": 20.78,
+        "word": " a",
+        "probability": 0.9965038299560547
+      },
+      {
+        "start": 20.78,
+        "end": 21.1,
+        "word": " tiny",
+        "probability": 0.9904078841209412
+      },
+      {
+        "start": 21.1,
+        "end": 21.7,
+        "word": " pie",
+        "probability": 0.9989525079727173
+      },
+      {
+        "start": 21.7,
+        "end": 22.52,
+        "word": " chart",
+        "probability": 0.9869307279586792
+      }
+    ]
+  },
+  {
+    "start": 22.52,
+    "end": 24.9,
+    "text": " The kettle earned my calendar",
+    "words": [
+      {
+        "start": 22.52,
+        "end": 23.34,
+        "word": " The",
+        "probability": 0.9702634811401367
+      },
+      {
+        "start": 23.34,
+        "end": 23.6,
+        "word": " kettle",
+        "probability": 0.997846245765686
+      },
+      {
+        "start": 23.6,
+        "end": 24.02,
+        "word": " earned",
+        "probability": 0.9396792650222778
+      },
+      {
+        "start": 24.02,
+        "end": 24.28,
+        "word": " my",
+        "probability": 0.997923731803894
+      },
+      {
+        "start": 24.28,
+        "end": 24.9,
+        "word": " calendar",
+        "probability": 0.962643027305603
+      }
+    ]
+  },
+  {
+    "start": 24.9,
+    "end": 28.46,
+    "text": " And boiled before I could start",
+    "words": [
+      {
+        "start": 24.9,
+        "end": 25.58,
+        "word": " And",
+        "probability": 0.8477996587753296
+      },
+      {
+        "start": 25.58,
+        "end": 25.9,
+        "word": " boiled",
+        "probability": 0.9937053322792053
+      },
+      {
+        "start": 25.9,
+        "end": 26.74,
+        "word": " before",
+        "probability": 0.9442249536514282
+      },
+      {
+        "start": 26.74,
+        "end": 27.54,
+        "word": " I",
+        "probability": 0.9937339425086975
+      },
+      {
+        "start": 27.54,
+        "end": 27.98,
+        "word": " could",
+        "probability": 0.9984480142593384
+      },
+      {
+        "start": 27.98,
+        "end": 28.46,
+        "word": " start",
+        "probability": 0.9303438067436218
+      }
+    ]
+  },
+  {
+    "start": 29.64,
+    "end": 33.64,
+    "text": " I woke up thinking that's absurd Then checked my phone for proof",
+    "words": [
+      {
+        "start": 29.64,
+        "end": 30.34,
+        "word": " I",
+        "probability": 0.6018158793449402
+      },
+      {
+        "start": 30.34,
+        "end": 30.56,
+        "word": " woke",
+        "probability": 0.994737446308136
+      },
+      {
+        "start": 30.56,
+        "end": 30.84,
+        "word": " up",
+        "probability": 0.9849889278411865
+      },
+      {
+        "start": 30.84,
+        "end": 31.06,
+        "word": " thinking",
+        "probability": 0.967021644115448
+      },
+      {
+        "start": 31.06,
+        "end": 31.5,
+        "word": " that's",
+        "probability": 0.9450318813323975
+      },
+      {
+        "start": 31.5,
+        "end": 32.04,
+        "word": " absurd",
+        "probability": 0.9993425011634827
+      },
+      {
+        "start": 32.04,
+        "end": 32.46,
+        "word": " Then",
+        "probability": 0.6602570414543152
+      },
+      {
+        "start": 32.46,
+        "end": 32.7,
+        "word": " checked",
+        "probability": 0.9382515549659729
+      },
+      {
+        "start": 32.7,
+        "end": 32.94,
+        "word": " my",
+        "probability": 0.9928620457649231
+      },
+      {
+        "start": 32.94,
+        "end": 33.16,
+        "word": " phone",
+        "probability": 0.9983558058738708
+      },
+      {
+        "start": 33.16,
+        "end": 33.36,
+        "word": " for",
+        "probability": 0.9946278929710388
+      },
+      {
+        "start": 33.36,
+        "end": 33.64,
+        "word": " proof",
+        "probability": 0.9924271702766418
+      }
+    ]
+  },
+  {
+    "start": 33.64,
+    "end": 37.28,
+    "text": " It had booked a meeting with my pillow To discuss my sleep routine",
+    "words": [
+      {
+        "start": 33.64,
+        "end": 33.76,
+        "word": " It",
+        "probability": 0.6964566111564636
+      },
+      {
+        "start": 33.76,
+        "end": 33.86,
+        "word": " had",
+        "probability": 0.7575851678848267
+      },
+      {
+        "start": 33.86,
+        "end": 34.08,
+        "word": " booked",
+        "probability": 0.9887638092041016
+      },
+      {
+        "start": 34.08,
+        "end": 34.28,
+        "word": " a",
+        "probability": 0.994668185710907
+      },
+      {
+        "start": 34.28,
+        "end": 34.54,
+        "word": " meeting",
+        "probability": 0.9969891905784607
+      },
+      {
+        "start": 34.54,
+        "end": 34.86,
+        "word": " with",
+        "probability": 0.8858444094657898
+      },
+      {
+        "start": 34.86,
+        "end": 35.1,
+        "word": " my",
+        "probability": 0.9932928085327148
+      },
+      {
+        "start": 35.1,
+        "end": 35.4,
+        "word": " pillow",
+        "probability": 0.9975593090057373
+      },
+      {
+        "start": 35.4,
+        "end": 35.8,
+        "word": " To",
+        "probability": 0.37391480803489685
+      },
+      {
+        "start": 35.8,
+        "end": 36.14,
+        "word": " discuss",
+        "probability": 0.9972979426383972
+      },
+      {
+        "start": 36.14,
+        "end": 36.42,
+        "word": " my",
+        "probability": 0.9977694749832153
+      },
+      {
+        "start": 36.42,
+        "end": 36.66,
+        "word": " sleep",
+        "probability": 0.9670277833938599
+      },
+      {
+        "start": 36.66,
+        "end": 37.28,
+        "word": " routine",
+        "probability": 0.9950619339942932
+      }
+    ]
+  },
+  {
+    "start": 38.5,
+    "end": 44.12,
+    "text": " What I saw in my dream Was tomorrow in a dressing gown",
+    "words": [
+      {
+        "start": 38.5,
+        "end": 39.2,
+        "word": " What",
+        "probability": 0.8701568841934204
+      },
+      {
+        "start": 39.2,
+        "end": 39.4,
+        "word": " I",
+        "probability": 0.9891476631164551
+      },
+      {
+        "start": 39.4,
+        "end": 39.78,
+        "word": " saw",
+        "probability": 0.9987988471984863
+      },
+      {
+        "start": 39.78,
+        "end": 40.14,
+        "word": " in",
+        "probability": 0.9890539646148682
+      },
+      {
+        "start": 40.14,
+        "end": 40.36,
+        "word": " my",
+        "probability": 0.99825519323349
+      },
+      {
+        "start": 40.36,
+        "end": 40.76,
+        "word": " dream",
+        "probability": 0.7929102182388306
+      },
+      {
+        "start": 40.76,
+        "end": 41.74,
+        "word": " Was",
+        "probability": 0.8884993195533752
+      },
+      {
+        "start": 41.74,
+        "end": 42.34,
+        "word": " tomorrow",
+        "probability": 0.9609578847885132
+      },
+      {
+        "start": 42.34,
+        "end": 42.82,
+        "word": " in",
+        "probability": 0.9736191034317017
+      },
+      {
+        "start": 42.82,
+        "end": 43.0,
+        "word": " a",
+        "probability": 0.997499406337738
+      },
+      {
+        "start": 43.0,
+        "end": 43.42,
+        "word": " dressing",
+        "probability": 0.9949550032615662
+      },
+      {
+        "start": 43.42,
+        "end": 44.12,
+        "word": " gown",
+        "probability": 0.987082839012146
+      }
+    ]
+  },
+  {
+    "start": 45.86,
+    "end": 51.46,
+    "text": " A robot folding laundry While the laundry folded down",
+    "words": [
+      {
+        "start": 45.65,
+        "end": 46.0,
+        "word": " A",
+        "probability": 0.9574326276779175
+      },
+      {
+        "start": 46.0,
+        "end": 46.32,
+        "word": " robot",
+        "probability": 0.9779351949691772
+      },
+      {
+        "start": 46.32,
+        "end": 47.06,
+        "word": " folding",
+        "probability": 0.8982561826705933
+      },
+      {
+        "start": 47.06,
+        "end": 47.7,
+        "word": " laundry",
+        "probability": 0.9983035326004028
+      },
+      {
+        "start": 47.7,
+        "end": 48.68,
+        "word": " While",
+        "probability": 0.9065731167793274
+      },
+      {
+        "start": 48.68,
+        "end": 49.04,
+        "word": " the",
+        "probability": 0.9972637891769409
+      },
+      {
+        "start": 49.04,
+        "end": 49.66,
+        "word": " laundry",
+        "probability": 0.9989656209945679
+      },
+      {
+        "start": 49.66,
+        "end": 50.36,
+        "word": " folded",
+        "probability": 0.988987386226654
+      },
+      {
+        "start": 50.36,
+        "end": 51.46,
+        "word": " down",
+        "probability": 0.9984816908836365
+      }
+    ]
+  },
+  {
+    "start": 51.46,
+    "end": 54.56,
+    "text": " My shoes could plan my route",
+    "words": [
+      {
+        "start": 51.46,
+        "end": 52.88,
+        "word": " My",
+        "probability": 0.31385529041290283
+      },
+      {
+        "start": 52.88,
+        "end": 53.14,
+        "word": " shoes",
+        "probability": 0.9908814430236816
+      },
+      {
+        "start": 53.14,
+        "end": 53.38,
+        "word": " could",
+        "probability": 0.9581519365310669
+      },
+      {
+        "start": 53.38,
+        "end": 53.68,
+        "word": " plan",
+        "probability": 0.6547954082489014
+      },
+      {
+        "start": 53.68,
+        "end": 54.16,
+        "word": " my",
+        "probability": 0.9926661849021912
+      },
+      {
+        "start": 54.16,
+        "end": 54.56,
+        "word": " route",
+        "probability": 0.9249076247215271
+      }
+    ]
+  },
+  {
+    "start": 54.56,
+    "end": 58.9,
+    "text": " My lamp could tell me when to leave",
+    "words": [
+      {
+        "start": 54.56,
+        "end": 55.14,
+        "word": " My",
+        "probability": 0.6069014072418213
+      },
+      {
+        "start": 55.14,
+        "end": 55.4,
+        "word": " lamp",
+        "probability": 0.9431456327438354
+      },
+      {
+        "start": 55.4,
+        "end": 55.96,
+        "word": " could",
+        "probability": 0.9653311371803284
+      },
+      {
+        "start": 55.96,
+        "end": 56.3,
+        "word": " tell",
+        "probability": 0.9983657002449036
+      },
+      {
+        "start": 56.3,
+        "end": 56.78,
+        "word": " me",
+        "probability": 0.9929359555244446
+      },
+      {
+        "start": 56.78,
+        "end": 57.16,
+        "word": " when",
+        "probability": 0.9600828886032104
+      },
+      {
+        "start": 57.16,
+        "end": 58.9,
+        "word": " to",
+        "probability": 0.9861050248146057
+      },
+      {
+        "start": 58.9,
+        "end": 58.9,
+        "word": " leave",
+        "probability": 0.9966365098953247
+      }
+    ]
+  },
+  {
+    "start": 59.46,
+    "end": 61.68,
+    "text": " The future looked impressive",
+    "words": [
+      {
+        "start": 59.440000000000005,
+        "end": 59.88,
+        "word": " The",
+        "probability": 0.8916358351707458
+      },
+      {
+        "start": 59.88,
+        "end": 60.26,
+        "word": " future",
+        "probability": 0.9975405931472778
+      },
+      {
+        "start": 60.26,
+        "end": 60.8,
+        "word": " looked",
+        "probability": 0.9863487482070923
+      },
+      {
+        "start": 60.8,
+        "end": 61.68,
+        "word": " impressive",
+        "probability": 0.9945726990699768
+      }
+    ]
+  },
+  {
+    "start": 61.68,
+    "end": 64.96,
+    "text": " And mildly hard to believe",
+    "words": [
+      {
+        "start": 61.68,
+        "end": 62.1,
+        "word": " And",
+        "probability": 0.297823041677475
+      },
+      {
+        "start": 62.1,
+        "end": 62.7,
+        "word": " mildly",
+        "probability": 0.9927502870559692
+      },
+      {
+        "start": 62.7,
+        "end": 63.62,
+        "word": " hard",
+        "probability": 0.9915900826454163
+      },
+      {
+        "start": 63.62,
+        "end": 64.1,
+        "word": " to",
+        "probability": 0.9935446977615356
+      },
+      {
+        "start": 64.1,
+        "end": 64.96,
+        "word": " believe",
+        "probability": 0.995799720287323
+      }
+    ]
+  },
+  {
+    "start": 65.96000000000001,
+    "end": 68.44,
+    "text": " A pocket-sized translator",
+    "words": [
+      {
+        "start": 65.96000000000001,
+        "end": 66.84,
+        "word": " A",
+        "probability": 0.939825713634491
+      },
+      {
+        "start": 66.84,
+        "end": 67.2,
+        "word": " pocket",
+        "probability": 0.9702866077423096
+      },
+      {
+        "start": 67.2,
+        "end": 67.66,
+        "word": "-sized",
+        "probability": 0.7275308668613434
+      },
+      {
+        "start": 67.66,
+        "end": 68.44,
+        "word": " translator",
+        "probability": 0.9730174541473389
+      }
+    ]
+  },
+  {
+    "start": 69.44,
+    "end": 72.14,
+    "text": " Made my houseplants talk in French",
+    "words": [
+      {
+        "start": 69.44,
+        "end": 70.32,
+        "word": " Made",
+        "probability": 0.9428412914276123
+      },
+      {
+        "start": 70.32,
+        "end": 70.54,
+        "word": " my",
+        "probability": 0.9941907525062561
+      },
+      {
+        "start": 70.54,
+        "end": 71.1,
+        "word": " houseplants",
+        "probability": 0.9378901521364847
+      },
+      {
+        "start": 71.1,
+        "end": 71.4,
+        "word": " talk",
+        "probability": 0.9700018763542175
+      },
+      {
+        "start": 71.4,
+        "end": 71.66,
+        "word": " in",
+        "probability": 0.9436918497085571
+      },
+      {
+        "start": 71.66,
+        "end": 72.14,
+        "word": " French",
+        "probability": 0.9096911549568176
+      }
+    ]
+  },
+  {
+    "start": 73.46000000000001,
+    "end": 75.46000000000001,
+    "text": " The fern said water me on Tuesdays",
+    "words": [
+      {
+        "start": 73.34,
+        "end": 73.78,
+        "word": " The",
+        "probability": 0.9819246530532837
+      },
+      {
+        "start": 73.78,
+        "end": 74.04,
+        "word": " fern",
+        "probability": 0.804231196641922
+      },
+      {
+        "start": 74.04,
+        "end": 74.24,
+        "word": " said",
+        "probability": 0.910728394985199
+      },
+      {
+        "start": 74.24,
+        "end": 74.48,
+        "word": " water",
+        "probability": 0.5523386001586914
+      },
+      {
+        "start": 74.48,
+        "end": 74.84,
+        "word": " me",
+        "probability": 0.9905849099159241
+      },
+      {
+        "start": 74.84,
+        "end": 75.16,
+        "word": " on",
+        "probability": 0.9938725233078003
+      },
+      {
+        "start": 75.16,
+        "end": 75.6,
+        "word": " Tuesdays",
+        "probability": 0.964847207069397
+      }
+    ]
+  },
+  {
+    "start": 76.04,
+    "end": 78.88,
+    "text": " Then gave my desk a wellness check",
+    "words": [
+      {
+        "start": 76.04,
+        "end": 76.42,
+        "word": " Then",
+        "probability": 0.966537594795227
+      },
+      {
+        "start": 76.42,
+        "end": 76.64,
+        "word": " gave",
+        "probability": 0.9918743968009949
+      },
+      {
+        "start": 76.64,
+        "end": 76.9,
+        "word": " my",
+        "probability": 0.9903546571731567
+      },
+      {
+        "start": 76.9,
+        "end": 77.26,
+        "word": " desk",
+        "probability": 0.9938663840293884
+      },
+      {
+        "start": 77.26,
+        "end": 77.58,
+        "word": " a",
+        "probability": 0.9970779418945312
+      },
+      {
+        "start": 77.58,
+        "end": 78.18,
+        "word": " wellness",
+        "probability": 0.9545122981071472
+      },
+      {
+        "start": 78.18,
+        "end": 78.88,
+        "word": " check",
+        "probability": 0.9429225921630859
+      }
+    ]
+  },
+  {
+    "start": 78.88,
+    "end": 85.84,
+    "text": " My self-driving sofa took me to the kitchen for a snack",
+    "words": [
+      {
+        "start": 78.88,
+        "end": 79.96,
+        "word": " My",
+        "probability": 0.5064725279808044
+      },
+      {
+        "start": 79.96,
+        "end": 80.44,
+        "word": " self",
+        "probability": 0.9434388279914856
+      },
+      {
+        "start": 80.44,
+        "end": 80.96,
+        "word": "-driving",
+        "probability": 0.903631180524826
+      },
+      {
+        "start": 80.96,
+        "end": 81.7,
+        "word": " sofa",
+        "probability": 0.9967688322067261
+      },
+      {
+        "start": 81.7,
+        "end": 82.28,
+        "word": " took",
+        "probability": 0.7630364894866943
+      },
+      {
+        "start": 82.28,
+        "end": 82.64,
+        "word": " me",
+        "probability": 0.9966865181922913
+      },
+      {
+        "start": 82.64,
+        "end": 83.58,
+        "word": " to",
+        "probability": 0.6199467778205872
+      },
+      {
+        "start": 83.58,
+        "end": 83.78,
+        "word": " the",
+        "probability": 0.9775348901748657
+      },
+      {
+        "start": 83.78,
+        "end": 84.28,
+        "word": " kitchen",
+        "probability": 0.9941032528877258
+      },
+      {
+        "start": 84.28,
+        "end": 85.04,
+        "word": " for",
+        "probability": 0.9626782536506653
+      },
+      {
+        "start": 85.04,
+        "end": 85.34,
+        "word": " a",
+        "probability": 0.9061256647109985
+      },
+      {
+        "start": 85.34,
+        "end": 85.84,
+        "word": " snack",
+        "probability": 0.9984147548675537
+      }
+    ]
+  },
+  {
+    "start": 85.84,
+    "end": 92.84,
+    "text": " It circled once around the table then refused to bring me back",
+    "words": [
+      {
+        "start": 85.84,
+        "end": 86.82,
+        "word": " It",
+        "probability": 0.48688986897468567
+      },
+      {
+        "start": 86.82,
+        "end": 87.18,
+        "word": " circled",
+        "probability": 0.928753137588501
+      },
+      {
+        "start": 87.18,
+        "end": 87.7,
+        "word": " once",
+        "probability": 0.9850460886955261
+      },
+      {
+        "start": 87.7,
+        "end": 88.32,
+        "word": " around",
+        "probability": 0.9930270314216614
+      },
+      {
+        "start": 88.32,
+        "end": 88.78,
+        "word": " the",
+        "probability": 0.992255687713623
+      },
+      {
+        "start": 88.78,
+        "end": 89.48,
+        "word": " table",
+        "probability": 0.9984337687492371
+      },
+      {
+        "start": 89.48,
+        "end": 90.08,
+        "word": " then",
+        "probability": 0.40300264954566956
+      },
+      {
+        "start": 90.08,
+        "end": 90.78,
+        "word": " refused",
+        "probability": 0.9949508905410767
+      },
+      {
+        "start": 90.78,
+        "end": 91.48,
+        "word": " to",
+        "probability": 0.9937601685523987
+      },
+      {
+        "start": 91.48,
+        "end": 91.8,
+        "word": " bring",
+        "probability": 0.9986956715583801
+      },
+      {
+        "start": 91.8,
+        "end": 92.22,
+        "word": " me",
+        "probability": 0.997174859046936
+      },
+      {
+        "start": 92.22,
+        "end": 92.84,
+        "word": " back",
+        "probability": 0.9989008903503418
+      }
+    ]
+  },
+  {
+    "start": 93.88,
+    "end": 98.02,
+    "text": " I asked a helpful little drone to find my missing keys",
+    "words": [
+      {
+        "start": 93.88,
+        "end": 94.72,
+        "word": " I",
+        "probability": 0.9076856970787048
+      },
+      {
+        "start": 94.72,
+        "end": 94.92,
+        "word": " asked",
+        "probability": 0.8235149383544922
+      },
+      {
+        "start": 94.92,
+        "end": 95.14,
+        "word": " a",
+        "probability": 0.9789748191833496
+      },
+      {
+        "start": 95.14,
+        "end": 95.48,
+        "word": " helpful",
+        "probability": 0.996260404586792
+      },
+      {
+        "start": 95.48,
+        "end": 95.94,
+        "word": " little",
+        "probability": 0.9880913496017456
+      },
+      {
+        "start": 95.94,
+        "end": 96.36,
+        "word": " drone",
+        "probability": 0.9954726099967957
+      },
+      {
+        "start": 96.36,
+        "end": 96.8,
+        "word": " to",
+        "probability": 0.9002176523208618
+      },
+      {
+        "start": 96.8,
+        "end": 97.1,
+        "word": " find",
+        "probability": 0.9980728626251221
+      },
+      {
+        "start": 97.1,
+        "end": 97.3,
+        "word": " my",
+        "probability": 0.995119571685791
+      },
+      {
+        "start": 97.3,
+        "end": 97.64,
+        "word": " missing",
+        "probability": 0.991694986820221
+      },
+      {
+        "start": 97.64,
+        "end": 98.02,
+        "word": " keys",
+        "probability": 0.9980556964874268
+      }
+    ]
+  },
+  {
+    "start": 98.02,
+    "end": 102.16,
+    "text": " It found them in my other hand and built me for the breeze",
+    "words": [
+      {
+        "start": 98.02,
+        "end": 98.14,
+        "word": " It",
+        "probability": 0.7266096472740173
+      },
+      {
+        "start": 98.14,
+        "end": 98.4,
+        "word": " found",
+        "probability": 0.9994619488716125
+      },
+      {
+        "start": 98.4,
+        "end": 98.62,
+        "word": " them",
+        "probability": 0.9962961077690125
+      },
+      {
+        "start": 98.62,
+        "end": 98.84,
+        "word": " in",
+        "probability": 0.9927775859832764
+      },
+      {
+        "start": 98.84,
+        "end": 99.08,
+        "word": " my",
+        "probability": 0.996281087398529
+      },
+      {
+        "start": 99.08,
+        "end": 99.42,
+        "word": " other",
+        "probability": 0.9989972710609436
+      },
+      {
+        "start": 99.42,
+        "end": 99.92,
+        "word": " hand",
+        "probability": 0.9990224838256836
+      },
+      {
+        "start": 99.92,
+        "end": 100.34,
+        "word": " and",
+        "probability": 0.8787361979484558
+      },
+      {
+        "start": 100.34,
+        "end": 100.54,
+        "word": " built",
+        "probability": 0.5680561661720276
+      },
+      {
+        "start": 100.54,
+        "end": 100.76,
+        "word": " me",
+        "probability": 0.998110294342041
+      },
+      {
+        "start": 100.76,
+        "end": 101.04,
+        "word": " for",
+        "probability": 0.997660756111145
+      },
+      {
+        "start": 101.04,
+        "end": 101.26,
+        "word": " the",
+        "probability": 0.9949593544006348
+      },
+      {
+        "start": 101.26,
+        "end": 102.16,
+        "word": " breeze",
+        "probability": 0.9943208694458008
+      }
+    ]
+  },
+  {
+    "start": 102.16,
+    "end": 108.6,
+    "text": " What I saw in my dream was tomorrow in a dressing gown",
+    "words": [
+      {
+        "start": 102.16,
+        "end": 103.54,
+        "word": " What",
+        "probability": 0.0670793354511261
+      },
+      {
+        "start": 103.54,
+        "end": 103.74,
+        "word": " I",
+        "probability": 0.9553288817405701
+      },
+      {
+        "start": 103.74,
+        "end": 104.12,
+        "word": " saw",
+        "probability": 0.9926707744598389
+      },
+      {
+        "start": 104.12,
+        "end": 104.5,
+        "word": " in",
+        "probability": 0.9734062552452087
+      },
+      {
+        "start": 104.5,
+        "end": 104.72,
+        "word": " my",
+        "probability": 0.9960402250289917
+      },
+      {
+        "start": 104.72,
+        "end": 105.04,
+        "word": " dream",
+        "probability": 0.9629572033882141
+      },
+      {
+        "start": 105.04,
+        "end": 106.12,
+        "word": " was",
+        "probability": 0.31178197264671326
+      },
+      {
+        "start": 106.12,
+        "end": 106.72,
+        "word": " tomorrow",
+        "probability": 0.8381603360176086
+      },
+      {
+        "start": 106.72,
+        "end": 107.2,
+        "word": " in",
+        "probability": 0.9099620580673218
+      },
+      {
+        "start": 107.2,
+        "end": 107.38,
+        "word": " a",
+        "probability": 0.9888023734092712
+      },
+      {
+        "start": 107.38,
+        "end": 107.82,
+        "word": " dressing",
+        "probability": 0.9940311312675476
+      },
+      {
+        "start": 107.82,
+        "end": 108.6,
+        "word": " gown",
+        "probability": 0.9944717884063721
+      }
+    ]
+  },
+  {
+    "start": 110.16,
+    "end": 116.14,
+    "text": " A robot folding laundry while the laundry folded down",
+    "words": [
+      {
+        "start": 109.83999999999999,
+        "end": 110.32,
+        "word": " A",
+        "probability": 0.35097917914390564
+      },
+      {
+        "start": 110.32,
+        "end": 110.66,
+        "word": " robot",
+        "probability": 0.9882021546363831
+      },
+      {
+        "start": 110.66,
+        "end": 111.4,
+        "word": " folding",
+        "probability": 0.7531043291091919
+      },
+      {
+        "start": 111.4,
+        "end": 112.08,
+        "word": " laundry",
+        "probability": 0.9981314539909363
+      },
+      {
+        "start": 112.08,
+        "end": 113.06,
+        "word": " while",
+        "probability": 0.8624274134635925
+      },
+      {
+        "start": 113.06,
+        "end": 113.38,
+        "word": " the",
+        "probability": 0.9960344433784485
+      },
+      {
+        "start": 113.38,
+        "end": 114.02,
+        "word": " laundry",
+        "probability": 0.9974874258041382
+      },
+      {
+        "start": 114.02,
+        "end": 114.8,
+        "word": " folded",
+        "probability": 0.9940451383590698
+      },
+      {
+        "start": 114.8,
+        "end": 116.14,
+        "word": " down",
+        "probability": 0.9984344840049744
+      }
+    ]
+  },
+  {
+    "start": 117.16,
+    "end": 123.62,
+    "text": " My shoes could plan my route, my lamp could tell me when to leave",
+    "words": [
+      {
+        "start": 116.75999999999999,
+        "end": 117.24,
+        "word": " My",
+        "probability": 0.9294480681419373
+      },
+      {
+        "start": 117.24,
+        "end": 117.5,
+        "word": " shoes",
+        "probability": 0.9991697072982788
+      },
+      {
+        "start": 117.5,
+        "end": 117.74,
+        "word": " could",
+        "probability": 0.9925324320793152
+      },
+      {
+        "start": 117.74,
+        "end": 118.08,
+        "word": " plan",
+        "probability": 0.9138383269309998
+      },
+      {
+        "start": 118.08,
+        "end": 118.54,
+        "word": " my",
+        "probability": 0.9734976887702942
+      },
+      {
+        "start": 118.54,
+        "end": 118.9,
+        "word": " route,",
+        "probability": 0.9726566076278687
+      },
+      {
+        "start": 119.1,
+        "end": 119.48,
+        "word": " my",
+        "probability": 0.9559785723686218
+      },
+      {
+        "start": 119.48,
+        "end": 119.76,
+        "word": " lamp",
+        "probability": 0.9919747710227966
+      },
+      {
+        "start": 119.76,
+        "end": 120.32,
+        "word": " could",
+        "probability": 0.9850515127182007
+      },
+      {
+        "start": 120.32,
+        "end": 120.64,
+        "word": " tell",
+        "probability": 0.9978118538856506
+      },
+      {
+        "start": 120.64,
+        "end": 121.1,
+        "word": " me",
+        "probability": 0.9961544871330261
+      },
+      {
+        "start": 121.1,
+        "end": 121.58,
+        "word": " when",
+        "probability": 0.9856643676757812
+      },
+      {
+        "start": 121.58,
+        "end": 121.9,
+        "word": " to",
+        "probability": 0.986174464225769
+      },
+      {
+        "start": 121.9,
+        "end": 123.62,
+        "word": " leave",
+        "probability": 0.9954342246055603
+      }
+    ]
+  },
+  {
+    "start": 124.16,
+    "end": 129.28,
+    "text": " The future looked impressive and mildly hard to believe",
+    "words": [
+      {
+        "start": 123.78,
+        "end": 124.26,
+        "word": " The",
+        "probability": 0.8938102126121521
+      },
+      {
+        "start": 124.26,
+        "end": 124.58,
+        "word": " future",
+        "probability": 0.998765230178833
+      },
+      {
+        "start": 124.58,
+        "end": 125.16,
+        "word": " looked",
+        "probability": 0.98317551612854
+      },
+      {
+        "start": 125.16,
+        "end": 126.02,
+        "word": " impressive",
+        "probability": 0.9968231916427612
+      },
+      {
+        "start": 126.02,
+        "end": 126.44,
+        "word": " and",
+        "probability": 0.9320762753486633
+      },
+      {
+        "start": 126.44,
+        "end": 127.14,
+        "word": " mildly",
+        "probability": 0.9937157034873962
+      },
+      {
+        "start": 127.14,
+        "end": 127.96,
+        "word": " hard",
+        "probability": 0.9985712766647339
+      },
+      {
+        "start": 127.96,
+        "end": 128.46,
+        "word": " to",
+        "probability": 0.9988017082214355
+      },
+      {
+        "start": 128.46,
+        "end": 129.28,
+        "word": " believe",
+        "probability": 0.9982773065567017
+      }
+    ]
+  },
+  {
+    "start": 130.67999999999998,
+    "end": 133.08,
+    "text": " There'll be screens inside the teaspoons",
+    "words": [
+      {
+        "start": 130.67999999999998,
+        "end": 131.48,
+        "word": " There'll",
+        "probability": 0.5206876918673515
+      },
+      {
+        "start": 131.48,
+        "end": 131.6,
+        "word": " be",
+        "probability": 0.995421826839447
+      },
+      {
+        "start": 131.6,
+        "end": 131.92,
+        "word": " screens",
+        "probability": 0.9809371829032898
+      },
+      {
+        "start": 131.92,
+        "end": 132.3,
+        "word": " inside",
+        "probability": 0.9728264808654785
+      },
+      {
+        "start": 132.3,
+        "end": 132.54,
+        "word": " the",
+        "probability": 0.9866238832473755
+      },
+      {
+        "start": 132.54,
+        "end": 133.08,
+        "word": " teaspoons",
+        "probability": 0.92357337474823
+      }
+    ]
+  },
+  {
+    "start": 133.8,
+    "end": 136.46,
+    "text": " There'll be smart socks that keep a score",
+    "words": [
+      {
+        "start": 133.7,
+        "end": 134.1,
+        "word": " There'll",
+        "probability": 0.6650017350912094
+      },
+      {
+        "start": 134.1,
+        "end": 134.24,
+        "word": " be",
+        "probability": 0.9973580241203308
+      },
+      {
+        "start": 134.24,
+        "end": 134.52,
+        "word": " smart",
+        "probability": 0.9315251111984253
+      },
+      {
+        "start": 134.52,
+        "end": 134.82,
+        "word": " socks",
+        "probability": 0.9281405806541443
+      },
+      {
+        "start": 134.82,
+        "end": 135.14,
+        "word": " that",
+        "probability": 0.9690378308296204
+      },
+      {
+        "start": 135.14,
+        "end": 135.54,
+        "word": " keep",
+        "probability": 0.9910105466842651
+      },
+      {
+        "start": 135.54,
+        "end": 135.78,
+        "word": " a",
+        "probability": 0.93248450756073
+      },
+      {
+        "start": 135.78,
+        "end": 136.46,
+        "word": " score",
+        "probability": 0.9982047080993652
+      }
+    ]
+  },
+  {
+    "start": 137.08,
+    "end": 139.92,
+    "text": " A hologram will greet you at the doorway",
+    "words": [
+      {
+        "start": 136.96,
+        "end": 137.36,
+        "word": " A",
+        "probability": 0.8924552202224731
+      },
+      {
+        "start": 137.36,
+        "end": 137.98,
+        "word": " hologram",
+        "probability": 0.9936291873455048
+      },
+      {
+        "start": 137.98,
+        "end": 138.2,
+        "word": " will",
+        "probability": 0.9805505275726318
+      },
+      {
+        "start": 138.2,
+        "end": 138.4,
+        "word": " greet",
+        "probability": 0.9997112154960632
+      },
+      {
+        "start": 138.4,
+        "end": 138.66,
+        "word": " you",
+        "probability": 0.9974005222320557
+      },
+      {
+        "start": 138.66,
+        "end": 139.08,
+        "word": " at",
+        "probability": 0.9960667490959167
+      },
+      {
+        "start": 139.08,
+        "end": 139.3,
+        "word": " the",
+        "probability": 0.9948745369911194
+      },
+      {
+        "start": 139.3,
+        "end": 139.92,
+        "word": " doorway",
+        "probability": 0.9879671931266785
+      }
+    ]
+  },
+  {
+    "start": 140.84,
+    "end": 143.36,
+    "text": " And ask what you came in for",
+    "words": [
+      {
+        "start": 140.66,
+        "end": 141.06,
+        "word": " And",
+        "probability": 0.8939427733421326
+      },
+      {
+        "start": 141.06,
+        "end": 141.4,
+        "word": " ask",
+        "probability": 0.9925541281700134
+      },
+      {
+        "start": 141.4,
+        "end": 141.72,
+        "word": " what",
+        "probability": 0.9827751517295837
+      },
+      {
+        "start": 141.72,
+        "end": 142.06,
+        "word": " you",
+        "probability": 0.997793436050415
+      },
+      {
+        "start": 142.06,
+        "end": 142.46,
+        "word": " came",
+        "probability": 0.996932864189148
+      },
+      {
+        "start": 142.46,
+        "end": 142.82,
+        "word": " in",
+        "probability": 0.9923838973045349
+      },
+      {
+        "start": 142.82,
+        "end": 143.36,
+        "word": " for",
+        "probability": 0.9969000816345215
+      }
+    ]
+  },
+  {
+    "start": 143.36,
+    "end": 147.1,
+    "text": " I'll say I'm here to find my glasses",
+    "words": [
+      {
+        "start": 143.36,
+        "end": 143.82,
+        "word": " I'll",
+        "probability": 0.9280980825424194
+      },
+      {
+        "start": 143.82,
+        "end": 144.24,
+        "word": " say",
+        "probability": 0.999052107334137
+      },
+      {
+        "start": 144.24,
+        "end": 144.74,
+        "word": " I'm",
+        "probability": 0.7876229882240295
+      },
+      {
+        "start": 144.74,
+        "end": 145.14,
+        "word": " here",
+        "probability": 0.9918931722640991
+      },
+      {
+        "start": 145.14,
+        "end": 145.48,
+        "word": " to",
+        "probability": 0.9971440434455872
+      },
+      {
+        "start": 145.48,
+        "end": 145.94,
+        "word": " find",
+        "probability": 0.9957948923110962
+      },
+      {
+        "start": 145.94,
+        "end": 146.36,
+        "word": " my",
+        "probability": 0.9966089725494385
+      },
+      {
+        "start": 146.36,
+        "end": 147.1,
+        "word": " glasses",
+        "probability": 0.9954851865768433
+      }
+    ]
+  },
+  {
+    "start": 147.72,
+    "end": 150.14,
+    "text": " It'll scam the room and blink",
+    "words": [
+      {
+        "start": 147.72,
+        "end": 148.14,
+        "word": " It'll",
+        "probability": 0.9603419601917267
+      },
+      {
+        "start": 148.14,
+        "end": 148.54,
+        "word": " scam",
+        "probability": 0.6627253890037537
+      },
+      {
+        "start": 148.54,
+        "end": 148.86,
+        "word": " the",
+        "probability": 0.9545626640319824
+      },
+      {
+        "start": 148.86,
+        "end": 149.2,
+        "word": " room",
+        "probability": 0.9917837381362915
+      },
+      {
+        "start": 149.2,
+        "end": 149.66,
+        "word": " and",
+        "probability": 0.989222526550293
+      },
+      {
+        "start": 149.66,
+        "end": 150.14,
+        "word": " blink",
+        "probability": 0.9983474016189575
+      }
+    ]
+  },
+  {
+    "start": 151.56,
+    "end": 154.12,
+    "text": " Then point to where I left them",
+    "words": [
+      {
+        "start": 151.23999999999998,
+        "end": 151.64,
+        "word": " Then",
+        "probability": 0.9659566283226013
+      },
+      {
+        "start": 151.64,
+        "end": 151.94,
+        "word": " point",
+        "probability": 0.9926119446754456
+      },
+      {
+        "start": 151.94,
+        "end": 152.36,
+        "word": " to",
+        "probability": 0.9972054362297058
+      },
+      {
+        "start": 152.36,
+        "end": 152.64,
+        "word": " where",
+        "probability": 0.9953497052192688
+      },
+      {
+        "start": 152.64,
+        "end": 153.14,
+        "word": " I",
+        "probability": 0.9924691319465637
+      },
+      {
+        "start": 153.14,
+        "end": 153.52,
+        "word": " left",
+        "probability": 0.9976575374603271
+      },
+      {
+        "start": 153.52,
+        "end": 154.12,
+        "word": " them",
+        "probability": 0.9984379410743713
+      }
+    ]
+  },
+  {
+    "start": 154.12,
+    "end": 157.1,
+    "text": " Just beside the kitchen sink",
+    "words": [
+      {
+        "start": 154.12,
+        "end": 154.48,
+        "word": " Just",
+        "probability": 0.8075457215309143
+      },
+      {
+        "start": 154.48,
+        "end": 155.26,
+        "word": " beside",
+        "probability": 0.9974009990692139
+      },
+      {
+        "start": 155.26,
+        "end": 155.82,
+        "word": " the",
+        "probability": 0.9938691258430481
+      },
+      {
+        "start": 155.82,
+        "end": 156.4,
+        "word": " kitchen",
+        "probability": 0.9980220794677734
+      },
+      {
+        "start": 156.4,
+        "end": 157.1,
+        "word": " sink",
+        "probability": 0.9988162517547607
+      }
+    ]
+  },
+  {
+    "start": 157.1,
+    "end": 158.88,
+    "text": " What I saw in my dream",
+    "words": [
+      {
+        "start": 157.1,
+        "end": 157.48,
+        "word": " What",
+        "probability": 0.7518517374992371
+      },
+      {
+        "start": 157.48,
+        "end": 157.7,
+        "word": " I",
+        "probability": 0.9844968318939209
+      },
+      {
+        "start": 157.7,
+        "end": 158.06,
+        "word": " saw",
+        "probability": 0.9980903267860413
+      },
+      {
+        "start": 158.06,
+        "end": 158.42,
+        "word": " in",
+        "probability": 0.9777404069900513
+      },
+      {
+        "start": 158.42,
+        "end": 158.64,
+        "word": " my",
+        "probability": 0.997217059135437
+      },
+      {
+        "start": 158.64,
+        "end": 158.88,
+        "word": " dream",
+        "probability": 0.988243043422699
+      }
+    ]
+  },
+  {
+    "start": 158.88,
+    "end": 161.96,
+    "text": " May be closer than it seems my robot made me",
+    "words": [
+      {
+        "start": 158.88,
+        "end": 159.28,
+        "word": " May",
+        "probability": 0.16900475323200226
+      },
+      {
+        "start": 159.28,
+        "end": 159.5,
+        "word": " be",
+        "probability": 0.99643874168396
+      },
+      {
+        "start": 159.5,
+        "end": 159.72,
+        "word": " closer",
+        "probability": 0.9935791492462158
+      },
+      {
+        "start": 159.72,
+        "end": 160.16,
+        "word": " than",
+        "probability": 0.8797434568405151
+      },
+      {
+        "start": 160.16,
+        "end": 160.36,
+        "word": " it",
+        "probability": 0.9885162115097046
+      },
+      {
+        "start": 160.36,
+        "end": 160.56,
+        "word": " seems",
+        "probability": 0.9835227131843567
+      },
+      {
+        "start": 160.56,
+        "end": 160.82,
+        "word": " my",
+        "probability": 0.2617073357105255
+      },
+      {
+        "start": 160.82,
+        "end": 161.18,
+        "word": " robot",
+        "probability": 0.9900941252708435
+      },
+      {
+        "start": 161.18,
+        "end": 161.54,
+        "word": " made",
+        "probability": 0.9837340116500854
+      },
+      {
+        "start": 161.54,
+        "end": 161.96,
+        "word": " me",
+        "probability": 0.9748224020004272
+      }
+    ]
+  },
+  {
+    "start": 161.96,
+    "end": 164.04,
+    "text": " Breakfast then requested vacation leave",
+    "words": [
+      {
+        "start": 161.96,
+        "end": 162.34,
+        "word": " Breakfast",
+        "probability": 0.6727908253669739
+      },
+      {
+        "start": 162.34,
+        "end": 162.74,
+        "word": " then",
+        "probability": 0.7554717063903809
+      },
+      {
+        "start": 162.74,
+        "end": 163.12,
+        "word": " requested",
+        "probability": 0.8528067469596863
+      },
+      {
+        "start": 163.12,
+        "end": 163.64,
+        "word": " vacation",
+        "probability": 0.9873719215393066
+      },
+      {
+        "start": 163.64,
+        "end": 164.04,
+        "word": " leave",
+        "probability": 0.8920040130615234
+      }
+    ]
+  },
+  {
+    "start": 164.04,
+    "end": 165.96,
+    "text": " My shoes mapped out the future",
+    "words": [
+      {
+        "start": 164.04,
+        "end": 164.22,
+        "word": " My",
+        "probability": 0.8587309122085571
+      },
+      {
+        "start": 164.22,
+        "end": 164.44,
+        "word": " shoes",
+        "probability": 0.9945490956306458
+      },
+      {
+        "start": 164.44,
+        "end": 164.7,
+        "word": " mapped",
+        "probability": 0.9839972257614136
+      },
+      {
+        "start": 164.7,
+        "end": 165.02,
+        "word": " out",
+        "probability": 0.9966508746147156
+      },
+      {
+        "start": 165.02,
+        "end": 165.34,
+        "word": " the",
+        "probability": 0.9493334889411926
+      },
+      {
+        "start": 165.34,
+        "end": 165.96,
+        "word": " future",
+        "probability": 0.9977224469184875
+      }
+    ]
+  },
+  {
+    "start": 165.96,
+    "end": 167.64,
+    "text": " My lamp said you should go",
+    "words": [
+      {
+        "start": 165.96,
+        "end": 166.42,
+        "word": " My",
+        "probability": 0.8906084299087524
+      },
+      {
+        "start": 166.42,
+        "end": 166.64,
+        "word": " lamp",
+        "probability": 0.9855102300643921
+      },
+      {
+        "start": 166.64,
+        "end": 166.86,
+        "word": " said",
+        "probability": 0.9968425035476685
+      },
+      {
+        "start": 166.86,
+        "end": 167.08,
+        "word": " you",
+        "probability": 0.7950661182403564
+      },
+      {
+        "start": 167.08,
+        "end": 167.3,
+        "word": " should",
+        "probability": 0.9983651041984558
+      },
+      {
+        "start": 167.3,
+        "end": 167.64,
+        "word": " go",
+        "probability": 0.99810791015625
+      }
+    ]
+  },
+  {
+    "start": 167.64,
+    "end": 169.32,
+    "text": " I'm excited for tomorrow",
+    "words": [
+      {
+        "start": 167.64,
+        "end": 168.04,
+        "word": " I'm",
+        "probability": 0.9671603143215179
+      },
+      {
+        "start": 168.04,
+        "end": 168.42,
+        "word": " excited",
+        "probability": 0.9918997287750244
+      },
+      {
+        "start": 168.42,
+        "end": 168.82,
+        "word": " for",
+        "probability": 0.9956915974617004
+      },
+      {
+        "start": 168.82,
+        "end": 169.32,
+        "word": " tomorrow",
+        "probability": 0.9944307208061218
+      }
+    ]
+  },
+  {
+    "start": 169.32,
+    "end": 171.66,
+    "text": " If it learns to move more slow",
+    "words": [
+      {
+        "start": 169.32,
+        "end": 169.76,
+        "word": " If",
+        "probability": 0.8017080426216125
+      },
+      {
+        "start": 169.76,
+        "end": 169.94,
+        "word": " it",
+        "probability": 0.9962384700775146
+      },
+      {
+        "start": 169.94,
+        "end": 170.16,
+        "word": " learns",
+        "probability": 0.9958251714706421
+      },
+      {
+        "start": 170.16,
+        "end": 170.4,
+        "word": " to",
+        "probability": 0.9966637492179871
+      },
+      {
+        "start": 170.4,
+        "end": 170.58,
+        "word": " move",
+        "probability": 0.9919217824935913
+      },
+      {
+        "start": 170.58,
+        "end": 170.82,
+        "word": " more",
+        "probability": 0.9916337728500366
+      },
+      {
+        "start": 170.82,
+        "end": 171.66,
+        "word": " slow",
+        "probability": 0.906374454498291
+      }
+    ]
+  },
+  {
+    "start": 173.6,
+    "end": 176.46,
+    "text": " I woke up, checked the toaster",
+    "words": [
+      {
+        "start": 173.6,
+        "end": 174.32,
+        "word": " I",
+        "probability": 0.8299577832221985
+      },
+      {
+        "start": 174.32,
+        "end": 174.52,
+        "word": " woke",
+        "probability": 0.9975530505180359
+      },
+      {
+        "start": 174.52,
+        "end": 175.0,
+        "word": " up,",
+        "probability": 0.9951243996620178
+      },
+      {
+        "start": 175.18,
+        "end": 175.32,
+        "word": " checked",
+        "probability": 0.9297992587089539
+      },
+      {
+        "start": 175.32,
+        "end": 175.8,
+        "word": " the",
+        "probability": 0.985941469669342
+      },
+      {
+        "start": 175.8,
+        "end": 176.46,
+        "word": " toaster",
+        "probability": 0.993058830499649
+      }
+    ]
+  },
+  {
+    "start": 176.46,
+    "end": 179.98,
+    "text": " It was quietly in line",
+    "words": [
+      {
+        "start": 176.46,
+        "end": 177.08,
+        "word": " It",
+        "probability": 0.3028675317764282
+      },
+      {
+        "start": 177.08,
+        "end": 178.6,
+        "word": " was",
+        "probability": 0.973350465297699
+      },
+      {
+        "start": 178.6,
+        "end": 179.02,
+        "word": " quietly",
+        "probability": 0.9088169932365417
+      },
+      {
+        "start": 179.02,
+        "end": 179.5,
+        "word": " in",
+        "probability": 0.41499000787734985
+      },
+      {
+        "start": 179.5,
+        "end": 179.98,
+        "word": " line",
+        "probability": 0.9817261099815369
+      }
+    ]
+  },
+  {
+    "start": 181.0,
+    "end": 183.62,
+    "text": " It had raided my breakfast",
+    "words": [
+      {
+        "start": 181.0,
+        "end": 181.72,
+        "word": " It",
+        "probability": 0.9328610897064209
+      },
+      {
+        "start": 181.72,
+        "end": 181.9,
+        "word": " had",
+        "probability": 0.9203275442123413
+      },
+      {
+        "start": 181.9,
+        "end": 182.4,
+        "word": " raided",
+        "probability": 0.7861608862876892
+      },
+      {
+        "start": 182.4,
+        "end": 182.86,
+        "word": " my",
+        "probability": 0.9974352717399597
+      },
+      {
+        "start": 182.86,
+        "end": 183.62,
+        "word": " breakfast",
+        "probability": 0.9907943606376648
+      }
+    ]
+  },
+  {
+    "start": 183.62,
+    "end": 186.64,
+    "text": " Four stars out of nine",
+    "words": [
+      {
+        "start": 183.62,
+        "end": 184.48,
+        "word": " Four",
+        "probability": 0.13662953674793243
+      },
+      {
+        "start": 184.48,
+        "end": 185.06,
+        "word": " stars",
+        "probability": 0.7636958956718445
+      },
+      {
+        "start": 185.06,
+        "end": 185.98,
+        "word": " out",
+        "probability": 0.8772455453872681
+      },
+      {
+        "start": 185.98,
+        "end": 186.22,
+        "word": " of",
+        "probability": 0.9957886338233948
+      },
+      {
+        "start": 186.22,
+        "end": 186.64,
+        "word": " nine",
+        "probability": 0.9840452671051025
+      }
+    ]
+  }
+]

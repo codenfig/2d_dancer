@@ -1,0 +1,134 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Lyric,DejaVu Sans,38,&H0099D8FF,&H00FAF0FF,&H002A1837,&H6020152A,-1,0,0,0,100,100,0,0,1,3.2,1.3,2,44,44,32,1
+Style: Box,DejaVu Sans,38,&H442A1735,&H442A1735,&H992F203E,&H00000000,0,0,0,0,100,100,0,0,1,1,0,7,0,0,0,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.64,0:00:04.58,Box,,0,0,0,,{\an7\pos(198,627)\fad(55,95)\p1}m 14 0 l 870 0 b 879 0 884 5 884 14 l 884 47 b 884 55 879 61 870 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:01.64,0:00:04.58,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf80}I {\kt80\kf26}dreamed {\kt106\kf26}my {\kt132\kf22}fridge {\kt154\kf20}could {\kt174\kf22}read {\kt196\kf22}my {\kt218\kf50}face
+Dialogue: 0,0:00:05.20,0:00:08.32,Box,,0,0,0,,{\an7\pos(272,627)\fad(55,95)\p1}m 14 0 l 723 0 b 732 0 737 5 737 14 l 737 47 b 737 55 732 61 723 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:05.20,0:00:08.32,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf80}And {\kt80\kf20}judge {\kt100\kf18}the {\kt118\kf46}groceries {\kt164\kf44}I {\kt208\kf78}chose
+Dialogue: 0,0:00:09.00,0:00:11.54,Box,,0,0,0,,{\an7\pos(177,627)\fad(55,95)\p1}m 14 0 l 912 0 b 921 0 926 5 926 14 l 926 47 b 926 55 921 61 912 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:09.00,0:00:11.54,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf42}It {\kt42\kf24}said {\kt66\kf18}you {\kt84\kf22}bought {\kt106\kf28}three {\kt134\kf28}kinds {\kt162\kf18}of {\kt180\kf48}cheese
+Dialogue: 0,0:00:11.86,0:00:15.00,Box,,0,0,0,,{\an7\pos(240,627)\fad(55,95)\p1}m 14 0 l 786 0 b 795 0 800 5 800 14 l 800 47 b 800 55 795 61 786 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:11.86,0:00:15.00,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf40}Perhaps {\kt40\kf24}let {\kt64\kf34}one {\kt98\kf32}of {\kt130\kf40}those {\kt170\kf40}things {\kt210\kf78}go
+Dialogue: 0,0:00:15.58,0:00:18.70,Box,,0,0,0,,{\an7\pos(240,627)\fad(55,95)\p1}m 14 0 l 786 0 b 795 0 800 5 800 14 l 800 47 b 800 55 795 61 786 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:15.58,0:00:18.70,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf80}My {\kt80\kf40}toaster {\kt120\kf28}asked {\kt148\kf22}me {\kt170\kf24}for {\kt194\kf28}a {\kt222\kf64}password
+Dialogue: 0,0:00:19.00,0:00:22.52,Box,,0,0,0,,{\an7\pos(272,627)\fad(55,95)\p1}m 14 0 l 723 0 b 732 0 737 5 737 14 l 737 47 b 737 55 732 61 723 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:19.00,0:00:22.52,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf96}Then {\kt96\kf58}displayed {\kt154\kf24}a {\kt178\kf32}tiny {\kt210\kf60}pie {\kt270\kf82}chart
+Dialogue: 0,0:00:22.52,0:00:24.90,Box,,0,0,0,,{\an7\pos(282,627)\fad(55,95)\p1}m 14 0 l 702 0 b 711 0 716 5 716 14 l 716 47 b 716 55 711 61 702 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:22.52,0:00:24.90,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf82}The {\kt82\kf26}kettle {\kt108\kf42}learned {\kt150\kf26}my {\kt176\kf62}calendar
+Dialogue: 0,0:00:24.90,0:00:28.72,Box,,0,0,0,,{\an7\pos(272,627)\fad(55,95)\p1}m 14 0 l 723 0 b 732 0 737 5 737 14 l 737 47 b 737 55 732 61 723 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:24.90,0:00:28.72,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf68}And {\kt68\kf32}boiled {\kt100\kf84}before {\kt184\kf80}I {\kt264\kf44}could {\kt308\kf48}start
+Dialogue: 0,0:00:29.64,0:00:32.04,Box,,0,0,0,,{\an7\pos(261,627)\fad(55,95)\p1}m 14 0 l 744 0 b 753 0 758 5 758 14 l 758 47 b 758 55 753 61 744 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:29.64,0:00:32.04,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf70}I {\kt70\kf22}woke {\kt92\kf28}up {\kt120\kf22}thinking {\kt142\kf44}that's {\kt186\kf54}absurd
+Dialogue: 0,0:00:32.04,0:00:33.64,Box,,0,0,0,,{\an7\pos(272,627)\fad(55,95)\p1}m 14 0 l 723 0 b 732 0 737 5 737 14 l 737 47 b 737 55 732 61 723 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:32.04,0:00:33.64,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf42}Then {\kt42\kf24}checked {\kt66\kf24}my {\kt90\kf22}phone {\kt112\kf20}for {\kt132\kf28}proof
+Dialogue: 0,0:00:33.64,0:00:35.80,Box,,0,0,0,,{\an7\pos(167,627)\fad(55,95)\p1}m 14 0 l 933 0 b 942 0 947 5 947 14 l 947 47 b 947 55 942 61 933 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:33.64,0:00:35.80,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf12}It {\kt12\kf10}had {\kt22\kf22}booked {\kt44\kf20}a {\kt64\kf26}meeting {\kt90\kf32}with {\kt122\kf24}my {\kt146\kf30}pillow {\kt176\kf40}To
+Dialogue: 0,0:00:35.80,0:00:37.54,Box,,0,0,0,,{\an7\pos(335,627)\fad(55,95)\p1}m 14 0 l 596 0 b 605 0 610 5 610 14 l 610 47 b 610 55 605 61 596 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:35.80,0:00:37.54,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf34}Discuss {\kt34\kf28}my {\kt62\kf24}sleep {\kt86\kf62}routine
+Dialogue: 0,0:00:38.50,0:00:40.76,Box,,0,0,0,,{\an7\pos(335,627)\fad(55,95)\p1}m 14 0 l 596 0 b 605 0 610 5 610 14 l 610 47 b 610 55 605 61 596 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:38.50,0:00:40.76,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf70}What {\kt70\kf20}I {\kt90\kf38}saw {\kt128\kf36}in {\kt164\kf22}my {\kt186\kf40}dream
+Dialogue: 0,0:00:40.76,0:00:44.38,Box,,0,0,0,,{\an7\pos(272,627)\fad(55,95)\p1}m 14 0 l 723 0 b 732 0 737 5 737 14 l 737 47 b 737 55 732 61 723 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:40.76,0:00:44.38,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf98}Was {\kt98\kf60}tomorrow {\kt158\kf48}in {\kt206\kf18}a {\kt224\kf42}dressing {\kt266\kf70}gown
+Dialogue: 0,0:00:45.65,0:00:47.70,Box,,0,0,0,,{\an7\pos(335,627)\fad(55,95)\p1}m 14 0 l 596 0 b 605 0 610 5 610 14 l 610 47 b 610 55 605 61 596 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:45.65,0:00:47.70,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf35}A {\kt35\kf32}robot {\kt67\kf74}folding {\kt141\kf64}laundry
+Dialogue: 0,0:00:47.70,0:00:51.46,Box,,0,0,0,,{\an7\pos(293,627)\fad(55,95)\p1}m 14 0 l 681 0 b 690 0 695 5 695 14 l 695 47 b 695 55 690 61 681 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:47.70,0:00:51.46,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf98}While {\kt98\kf36}the {\kt134\kf62}laundry {\kt196\kf70}folded {\kt266\kf110}down
+Dialogue: 0,0:00:51.46,0:00:54.56,Box,,0,0,0,,{\an7\pos(303,627)\fad(55,95)\p1}m 14 0 l 660 0 b 669 0 674 5 674 14 l 674 47 b 674 55 669 61 660 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:51.46,0:00:54.56,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf142}My {\kt142\kf26}shoes {\kt168\kf24}could {\kt192\kf30}plan {\kt222\kf48}my {\kt270\kf40}route
+Dialogue: 0,0:00:54.56,0:00:59.16,Box,,0,0,0,,{\an7\pos(230,627)\fad(55,95)\p1}m 14 0 l 807 0 b 816 0 821 5 821 14 l 821 47 b 821 55 816 61 807 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:54.56,0:00:59.16,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf58}My {\kt58\kf26}lamp {\kt84\kf56}could {\kt140\kf34}tell {\kt174\kf48}me {\kt222\kf38}when {\kt260\kf174}to {\kt434\kf1}leave
+Dialogue: 0,0:00:59.44,0:01:01.68,Box,,0,0,0,,{\an7\pos(303,627)\fad(55,95)\p1}m 14 0 l 660 0 b 669 0 674 5 674 14 l 674 47 b 674 55 669 61 660 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:00:59.44,0:01:01.68,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf44}The {\kt44\kf38}future {\kt82\kf54}looked {\kt136\kf88}impressive
+Dialogue: 0,0:01:01.68,0:01:05.22,Box,,0,0,0,,{\an7\pos(324,627)\fad(55,95)\p1}m 14 0 l 618 0 b 627 0 632 5 632 14 l 632 47 b 632 55 627 61 618 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:01.68,0:01:05.22,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf42}And {\kt42\kf60}mildly {\kt102\kf92}hard {\kt194\kf48}to {\kt242\kf86}believe
+Dialogue: 0,0:01:05.96,0:01:08.70,Box,,0,0,0,,{\an7\pos(324,627)\fad(55,95)\p1}m 14 0 l 618 0 b 627 0 632 5 632 14 l 632 47 b 632 55 627 61 618 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:05.96,0:01:08.70,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf88}A {\kt88\kf36}pocket{\kt124\kf46}-sized {\kt170\kf78}translator
+Dialogue: 0,0:01:09.44,0:01:12.40,Box,,0,0,0,,{\an7\pos(240,627)\fad(55,95)\p1}m 14 0 l 786 0 b 795 0 800 5 800 14 l 800 47 b 800 55 795 61 786 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:09.44,0:01:12.40,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf88}Made {\kt88\kf22}my {\kt110\kf56}houseplants {\kt166\kf30}talk {\kt196\kf26}in {\kt222\kf48}French
+Dialogue: 0,0:01:13.34,0:01:15.86,Box,,0,0,0,,{\an7\pos(240,627)\fad(55,95)\p1}m 14 0 l 786 0 b 795 0 800 5 800 14 l 800 47 b 800 55 795 61 786 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:13.34,0:01:15.86,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf44}The {\kt44\kf26}fern {\kt70\kf20}said {\kt90\kf24}water {\kt114\kf36}me {\kt150\kf32}on {\kt182\kf44}Tuesdays
+Dialogue: 0,0:01:16.04,0:01:18.88,Box,,0,0,0,,{\an7\pos(240,627)\fad(55,95)\p1}m 14 0 l 786 0 b 795 0 800 5 800 14 l 800 47 b 800 55 795 61 786 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:16.04,0:01:18.88,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf38}Then {\kt38\kf22}gave {\kt60\kf26}my {\kt86\kf36}desk {\kt122\kf32}a {\kt154\kf60}wellness {\kt214\kf70}check
+Dialogue: 0,0:01:18.88,0:01:23.58,Box,,0,0,0,,{\an7\pos(261,627)\fad(55,95)\p1}m 14 0 l 744 0 b 753 0 758 5 758 14 l 758 47 b 758 55 753 61 744 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:18.88,0:01:23.58,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf108}My {\kt108\kf48}self{\kt156\kf52}-driving {\kt208\kf74}sofa {\kt282\kf58}took {\kt340\kf36}me {\kt376\kf94}to
+Dialogue: 0,0:01:23.58,0:01:25.84,Box,,0,0,0,,{\an7\pos(335,627)\fad(55,95)\p1}m 14 0 l 596 0 b 605 0 610 5 610 14 l 610 47 b 610 55 605 61 596 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:23.58,0:01:25.84,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf20}The {\kt20\kf50}kitchen {\kt70\kf76}for {\kt146\kf30}a {\kt176\kf50}snack
+Dialogue: 0,0:01:25.84,0:01:29.48,Box,,0,0,0,,{\an7\pos(261,627)\fad(55,95)\p1}m 14 0 l 744 0 b 753 0 758 5 758 14 l 758 47 b 758 55 753 61 744 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:25.84,0:01:29.48,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf98}It {\kt98\kf36}circled {\kt134\kf52}once {\kt186\kf62}around {\kt248\kf46}the {\kt294\kf70}table
+Dialogue: 0,0:01:29.48,0:01:33.10,Box,,0,0,0,,{\an7\pos(293,627)\fad(55,95)\p1}m 14 0 l 681 0 b 690 0 695 5 695 14 l 695 47 b 695 55 690 61 681 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:29.48,0:01:33.10,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf60}Then {\kt60\kf70}refused {\kt130\kf70}to {\kt200\kf32}bring {\kt232\kf42}me {\kt274\kf62}back
+Dialogue: 0,0:01:33.88,0:01:36.36,Box,,0,0,0,,{\an7\pos(282,627)\fad(55,95)\p1}m 14 0 l 702 0 b 711 0 716 5 716 14 l 716 47 b 716 55 711 61 702 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:33.88,0:01:36.36,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf84}I {\kt84\kf20}asked {\kt104\kf22}a {\kt126\kf34}helpful {\kt160\kf46}little {\kt206\kf42}drone
+Dialogue: 0,0:01:36.36,0:01:38.02,Box,,0,0,0,,{\an7\pos(335,627)\fad(55,95)\p1}m 14 0 l 596 0 b 605 0 610 5 610 14 l 610 47 b 610 55 605 61 596 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:36.36,0:01:38.02,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf44}To {\kt44\kf30}find {\kt74\kf20}my {\kt94\kf34}missing {\kt128\kf38}keys
+Dialogue: 0,0:01:38.02,0:01:39.92,Box,,0,0,0,,{\an7\pos(282,627)\fad(55,95)\p1}m 14 0 l 702 0 b 711 0 716 5 716 14 l 716 47 b 716 55 711 61 702 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:38.02,0:01:39.92,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf12}It {\kt12\kf26}found {\kt38\kf22}them {\kt60\kf22}in {\kt82\kf24}my {\kt106\kf34}other {\kt140\kf50}hand
+Dialogue: 0,0:01:39.92,0:01:42.16,Box,,0,0,0,,{\an7\pos(303,627)\fad(55,95)\p1}m 14 0 l 660 0 b 669 0 674 5 674 14 l 674 47 b 674 55 669 61 660 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:39.92,0:01:42.16,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf42}And {\kt42\kf20}billed {\kt62\kf22}me {\kt84\kf28}for {\kt112\kf22}the {\kt134\kf90}breeze
+Dialogue: 0,0:01:42.16,0:01:45.04,Box,,0,0,0,,{\an7\pos(335,627)\fad(55,95)\p1}m 14 0 l 596 0 b 605 0 610 5 610 14 l 610 47 b 610 55 605 61 596 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:42.16,0:01:45.04,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf138}What {\kt138\kf20}I {\kt158\kf38}saw {\kt196\kf38}in {\kt234\kf22}my {\kt256\kf32}dream
+Dialogue: 0,0:01:45.04,0:01:48.86,Box,,0,0,0,,{\an7\pos(272,627)\fad(55,95)\p1}m 14 0 l 723 0 b 732 0 737 5 737 14 l 737 47 b 737 55 732 61 723 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:45.04,0:01:48.86,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf108}Was {\kt108\kf60}tomorrow {\kt168\kf48}in {\kt216\kf18}a {\kt234\kf44}dressing {\kt278\kf78}gown
+Dialogue: 0,0:01:49.84,0:01:52.08,Box,,0,0,0,,{\an7\pos(335,627)\fad(55,95)\p1}m 14 0 l 596 0 b 605 0 610 5 610 14 l 610 47 b 610 55 605 61 596 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:49.84,0:01:52.08,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf48}A {\kt48\kf34}robot {\kt82\kf74}folding {\kt156\kf68}laundry
+Dialogue: 0,0:01:52.08,0:01:56.40,Box,,0,0,0,,{\an7\pos(293,627)\fad(55,95)\p1}m 14 0 l 681 0 b 690 0 695 5 695 14 l 695 47 b 695 55 690 61 681 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:52.08,0:01:56.40,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf98}While {\kt98\kf32}the {\kt130\kf64}laundry {\kt194\kf78}folded {\kt272\kf134}down
+Dialogue: 0,0:01:56.76,0:01:59.10,Box,,0,0,0,,{\an7\pos(293,627)\fad(55,95)\p1}m 14 0 l 681 0 b 690 0 695 5 695 14 l 695 47 b 695 55 690 61 681 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:56.76,0:01:59.10,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf48}My {\kt48\kf26}shoes {\kt74\kf24}could {\kt98\kf34}plan {\kt132\kf46}my {\kt178\kf36}route,
+Dialogue: 0,0:01:59.10,0:02:03.78,Box,,0,0,0,,{\an7\pos(230,627)\fad(55,95)\p1}m 14 0 l 807 0 b 816 0 821 5 821 14 l 821 47 b 821 55 816 61 807 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:01:59.10,0:02:03.78,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf38}My {\kt38\kf28}lamp {\kt66\kf56}could {\kt122\kf32}tell {\kt154\kf46}me {\kt200\kf48}when {\kt248\kf32}to {\kt280\kf172}leave
+Dialogue: 0,0:02:03.78,0:02:06.02,Box,,0,0,0,,{\an7\pos(303,627)\fad(55,95)\p1}m 14 0 l 660 0 b 669 0 674 5 674 14 l 674 47 b 674 55 669 61 660 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:03.78,0:02:06.02,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf48}The {\kt48\kf32}future {\kt80\kf58}looked {\kt138\kf86}impressive
+Dialogue: 0,0:02:06.02,0:02:09.54,Box,,0,0,0,,{\an7\pos(324,627)\fad(55,95)\p1}m 14 0 l 618 0 b 627 0 632 5 632 14 l 632 47 b 632 55 627 61 618 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:06.02,0:02:09.54,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf42}And {\kt42\kf70}mildly {\kt112\kf82}hard {\kt194\kf50}to {\kt244\kf82}believe
+Dialogue: 0,0:02:10.68,0:02:13.34,Box,,0,0,0,,{\an7\pos(177,627)\fad(55,95)\p1}m 14 0 l 912 0 b 921 0 926 5 926 14 l 926 47 b 926 55 921 61 912 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:10.68,0:02:13.34,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf80}There'll {\kt80\kf12}be {\kt92\kf32}screens {\kt124\kf38}inside {\kt162\kf24}the {\kt186\kf54}teaspoons
+Dialogue: 0,0:02:13.70,0:02:16.72,Box,,0,0,0,,{\an7\pos(167,627)\fad(55,95)\p1}m 14 0 l 933 0 b 942 0 947 5 947 14 l 947 47 b 947 55 942 61 933 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:13.70,0:02:16.72,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf40}There'll {\kt40\kf14}be {\kt54\kf28}smart {\kt82\kf30}socks {\kt112\kf32}that {\kt144\kf40}keep {\kt184\kf24}a {\kt208\kf68}score
+Dialogue: 0,0:02:16.96,0:02:20.18,Box,,0,0,0,,{\an7\pos(177,627)\fad(55,95)\p1}m 14 0 l 912 0 b 921 0 926 5 926 14 l 926 47 b 926 55 921 61 912 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:16.96,0:02:20.18,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf40}A {\kt40\kf62}hologram {\kt102\kf22}will {\kt124\kf20}greet {\kt144\kf26}you {\kt170\kf42}at {\kt212\kf22}the {\kt234\kf62}doorway
+Dialogue: 0,0:02:20.66,0:02:23.36,Box,,0,0,0,,{\an7\pos(303,627)\fad(55,95)\p1}m 14 0 l 660 0 b 669 0 674 5 674 14 l 674 47 b 674 55 669 61 660 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:20.66,0:02:23.36,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf40}And {\kt40\kf34}ask {\kt74\kf32}what {\kt106\kf34}you {\kt140\kf40}came {\kt180\kf36}in {\kt216\kf54}for
+Dialogue: 0,0:02:23.36,0:02:27.36,Box,,0,0,0,,{\an7\pos(219,627)\fad(55,95)\p1}m 14 0 l 828 0 b 837 0 842 5 842 14 l 842 47 b 842 55 837 61 828 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:23.36,0:02:27.36,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf46}I'll {\kt46\kf42}say {\kt88\kf50}I'm {\kt138\kf40}here {\kt178\kf34}to {\kt212\kf46}find {\kt258\kf42}my {\kt300\kf74}glasses
+Dialogue: 0,0:02:27.72,0:02:30.40,Box,,0,0,0,,{\an7\pos(293,627)\fad(55,95)\p1}m 14 0 l 681 0 b 690 0 695 5 695 14 l 695 47 b 695 55 690 61 681 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:27.72,0:02:30.40,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf42}It'll {\kt42\kf40}scan {\kt82\kf32}the {\kt114\kf34}room {\kt148\kf46}and {\kt194\kf48}blink
+Dialogue: 0,0:02:31.24,0:02:34.12,Box,,0,0,0,,{\an7\pos(272,627)\fad(55,95)\p1}m 14 0 l 723 0 b 732 0 737 5 737 14 l 737 47 b 737 55 732 61 723 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:31.24,0:02:34.12,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf40}Then {\kt40\kf30}point {\kt70\kf42}to {\kt112\kf28}where {\kt140\kf50}I {\kt190\kf38}left {\kt228\kf60}them
+Dialogue: 0,0:02:34.12,0:02:37.10,Box,,0,0,0,,{\an7\pos(303,627)\fad(55,95)\p1}m 14 0 l 660 0 b 669 0 674 5 674 14 l 674 47 b 674 55 669 61 660 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:34.12,0:02:37.10,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf36}Just {\kt36\kf78}beside {\kt114\kf56}the {\kt170\kf58}kitchen {\kt228\kf70}sink
+Dialogue: 0,0:02:37.10,0:02:38.88,Box,,0,0,0,,{\an7\pos(335,627)\fad(55,95)\p1}m 14 0 l 596 0 b 605 0 610 5 610 14 l 610 47 b 610 55 605 61 596 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:37.10,0:02:38.88,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf38}What {\kt38\kf22}I {\kt60\kf36}saw {\kt96\kf36}in {\kt132\kf22}my {\kt154\kf24}dream
+Dialogue: 0,0:02:38.88,0:02:40.56,Box,,0,0,0,,{\an7\pos(314,627)\fad(55,95)\p1}m 14 0 l 639 0 b 648 0 653 5 653 14 l 653 47 b 653 55 648 61 639 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:38.88,0:02:40.56,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf40}May {\kt40\kf20}be {\kt60\kf24}closer {\kt84\kf44}than {\kt128\kf18}it {\kt146\kf22}seems
+Dialogue: 0,0:02:40.56,0:02:42.38,Box,,0,0,0,,{\an7\pos(324,627)\fad(55,95)\p1}m 14 0 l 618 0 b 627 0 632 5 632 14 l 632 47 b 632 55 627 61 618 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:40.56,0:02:42.38,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf26}My {\kt26\kf36}robot {\kt62\kf36}made {\kt98\kf42}me {\kt140\kf42}breakfast
+Dialogue: 0,0:02:42.38,0:02:44.04,Box,,0,0,0,,{\an7\pos(293,627)\fad(55,95)\p1}m 14 0 l 681 0 b 690 0 695 5 695 14 l 695 47 b 695 55 690 61 681 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:42.38,0:02:44.04,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf36}Then {\kt36\kf38}requested {\kt74\kf50}vacation {\kt124\kf42}leave
+Dialogue: 0,0:02:44.04,0:02:45.96,Box,,0,0,0,,{\an7\pos(282,627)\fad(55,95)\p1}m 14 0 l 702 0 b 711 0 716 5 716 14 l 716 47 b 716 55 711 61 702 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:44.04,0:02:45.96,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf18}My {\kt18\kf22}shoes {\kt40\kf26}mapped {\kt66\kf32}out {\kt98\kf32}the {\kt130\kf62}future
+Dialogue: 0,0:02:45.96,0:02:47.64,Box,,0,0,0,,{\an7\pos(324,627)\fad(55,95)\p1}m 14 0 l 618 0 b 627 0 632 5 632 14 l 632 47 b 632 55 627 61 618 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:45.96,0:02:47.64,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf46}My {\kt46\kf22}lamp {\kt68\kf22}said {\kt90\kf22}you {\kt112\kf22}should {\kt134\kf34}go
+Dialogue: 0,0:02:47.64,0:02:49.32,Box,,0,0,0,,{\an7\pos(335,627)\fad(55,95)\p1}m 14 0 l 596 0 b 605 0 610 5 610 14 l 610 47 b 610 55 605 61 596 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:47.64,0:02:49.32,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf40}I'm {\kt40\kf38}excited {\kt78\kf40}for {\kt118\kf50}tomorrow
+Dialogue: 0,0:02:49.32,0:02:51.92,Box,,0,0,0,,{\an7\pos(282,627)\fad(55,95)\p1}m 14 0 l 702 0 b 711 0 716 5 716 14 l 716 47 b 716 55 711 61 702 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:49.32,0:02:51.92,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf44}If {\kt44\kf18}it {\kt62\kf22}learns {\kt84\kf24}to {\kt108\kf18}move {\kt126\kf24}more {\kt150\kf84}slow
+Dialogue: 0,0:02:53.60,0:02:56.46,Box,,0,0,0,,{\an7\pos(282,627)\fad(55,95)\p1}m 14 0 l 702 0 b 711 0 716 5 716 14 l 716 47 b 716 55 711 61 702 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:53.60,0:02:56.46,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf72}I {\kt72\kf20}woke {\kt92\kf66}up, {\kt158\kf14}checked {\kt172\kf48}the {\kt220\kf66}toaster
+Dialogue: 0,0:02:56.46,0:03:00.24,Box,,0,0,0,,{\an7\pos(335,627)\fad(55,95)\p1}m 14 0 l 596 0 b 605 0 610 5 610 14 l 610 47 b 610 55 605 61 596 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:02:56.46,0:03:00.24,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf62}It {\kt62\kf152}was {\kt214\kf42}quietly {\kt256\kf96}online
+Dialogue: 0,0:03:01.00,0:03:03.62,Box,,0,0,0,,{\an7\pos(335,627)\fad(55,95)\p1}m 14 0 l 597 0 b 606 0 611 5 611 14 l 611 47 b 611 55 606 61 597 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:03:01.00,0:03:03.62,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf72}It {\kt72\kf18}had {\kt90\kf50}rated {\kt140\kf46}my {\kt186\kf76}breakfast
+Dialogue: 0,0:03:03.62,0:03:06.90,Box,,0,0,0,,{\an7\pos(335,627)\fad(55,95)\p1}m 14 0 l 596 0 b 605 0 610 5 610 14 l 610 47 b 610 55 605 61 596 61 l 14 61 b 5 61 0 55 0 47 l 0 14 b 0 5 5 0 14 0
+Dialogue: 1,0:03:03.62,0:03:06.90,Lyric,,0,0,0,,{\fad(55,95)}{\kt0\kf86}Four {\kt86\kf58}stars {\kt144\kf92}out {\kt236\kf24}of {\kt260\kf42}nine

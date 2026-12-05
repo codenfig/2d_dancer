@@ -6,6 +6,10 @@ A 2D animated music video that follows a dancer from a moonlit bedroom through a
 
 The finished video is 1280 × 720 at 24 fps and runs for roughly 3 minutes 10 seconds.
 
+## Street-walk lyric edition
+
+The [street-walk cut](street_walk/README.md) follows the singer along one continuous street, with karaoke lyrics and illustrated thought bubbles.
+
 ## Cinematic lyric edition
 
 The [revised cut](realistic/README.md) adds textured backgrounds, softer shadows, and karaoke lyrics.
