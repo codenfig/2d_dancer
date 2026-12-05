@@ -159,7 +159,7 @@ def mouth_shape(t, timing):
     return .25+.25*level,.82
 
 
-def actor(t,distance,zoom,timing):
+def actor(t,distance,zoom,timing,gesture=0.,pose_time=None):
     scale=1.25*zoom
     canvas=Image.new("RGBA",(round(500*scale),round(470*scale)))
     d=ImageDraw.Draw(canvas)
@@ -187,7 +187,8 @@ def actor(t,distance,zoom,timing):
         patch(data,fill,edge,width)
 
     phase=2*math.pi*distance/(SPEED*CYCLE)
-    movement=smooth(t/1.6)*smooth((LENGTH-t-1)/1.5)
+    pose_time=t if pose_time is None else pose_time
+    movement=smooth(pose_time/1.6)*smooth((LENGTH-pose_time-1)/1.5)
     bob=(4*math.cos(2*phase)+1.5*math.sin(phase))*movement
     lean=3.3*math.sin(phase)*movement
     torso_x=lean
@@ -226,6 +227,9 @@ def actor(t,distance,zoom,timing):
         swing=(30*math.sin(phase + (math.pi if front else 0)))*movement
         elbow=(anchor[0]+swing*.63-4,anchor[1]+43)
         hand=(anchor[0]+swing+10,anchor[1]+75-abs(swing)*.35)
+        if front and gesture:
+            elbow=lerp(elbow,(anchor[0]+34,anchor[1]+16),gesture)
+            hand=lerp(hand,(anchor[0]+70+5*math.sin(t*9),anchor[1]-23),gesture)
         path=curve((anchor,(elbow[0]-2,elbow[1]-20),(elbow[0]-6,elbow[1]+7),hand),16)
         line(path,INK,30 if front else 25,True)
         line(path,robe if front else robe_dark,25 if front else 21,True)
