@@ -136,7 +136,7 @@ def stroke(d, points, fill, width):
         d.ellipse((x-r, y-r, x+r, y+r), fill=fill)
 
 
-def dancer(d, x, y, scale, phase, energy, t, scene):
+def dancer(d, x, y, scale, phase, energy, t, scene, draw_shadow=True):
     pulse = math.sin(phase)
     sway = math.sin(phase / 2)
     turn = math.sin(phase / 4 + scene)
@@ -155,7 +155,8 @@ def dancer(d, x, y, scale, phase, energy, t, scene):
     def oval(a,b,c,e,fill,edge=None,width=2):
         d.ellipse((*p(a,b),*p(c,e)), fill=fill, outline=edge, width=max(1,round(scale*width)))
 
-    d.ellipse((x-96*scale,y+141*scale,x+100*scale,y+163*scale), fill="#523d61")
+    if draw_shadow:
+        d.ellipse((x-96*scale,y+141*scale,x+100*scale,y+163*scale), fill="#523d61")
     hip = (lean*.4, 29)
     shoulder = (lean, -84)
     # Feet and knees trace opposing paths so the weight visibly changes sides.

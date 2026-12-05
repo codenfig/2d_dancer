@@ -6,6 +6,10 @@ A 2D animated music video that follows a dancer from a moonlit bedroom through a
 
 The finished video is 1280 × 720 at 24 fps and runs for roughly 3 minutes 10 seconds.
 
+## Cinematic lyric edition
+
+The [revised cut](realistic/README.md) adds textured backgrounds, softer shadows, and karaoke lyrics.
+
 ## Assemble and play the finished video
 
 From a checkout of this repository, run:
