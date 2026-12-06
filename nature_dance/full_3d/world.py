@@ -6,6 +6,7 @@ import numpy as np
 rng=random.Random(791)
 TAU=math.tau
 SPRIGS=[]
+COLLIDERS=[]
 
 def smooth(t):
     t=max(0.,min(1.,t))
@@ -80,6 +81,7 @@ class Mesh:
 def house(mesh,x,y,w,d,h,col,roof,shop=False):
     z=terrain(x,y)
     front=y-d/2
+    COLLIDERS.append(("building",x,y,z+h/2,w,d,h))
     mesh.box(x,y,z+h*.5,w,d,h,col,1)
     mesh.box(x,y,z+.22,w+.12,d+.13,.44,(.30,.24,.16),1)
     far=front+d
@@ -122,6 +124,7 @@ def house(mesh,x,y,w,d,h,col,roof,shop=False):
             mesh.quad((l,y1,z+1.9),(r,y1,z+1.9),(r,y0,z+2.32),(l,y0,z+2.32),c)
             mesh.quad((l,y1,z+1.76),(r,y1,z+1.76),(r,y1,z+1.9),(l,y1,z+1.9),c)
         mesh.box(x,front-.76,z+.52,w*.85,.80,1.,beam,6)
+        COLLIDERS.append(("market stall",x,front-.76,z+.56,w*.87,.86,1.12))
         for k in range(32):
             xx=x+rng.uniform(-w*.39,w*.39)
             yy=front-rng.uniform(.45,1.06)
@@ -131,6 +134,8 @@ def house(mesh,x,y,w,d,h,col,roof,shop=False):
 def tree(mesh,x,y,h,pine):
     z=terrain(x,y)
     lean=rng.uniform(-.16,.16)*h
+    r=.114*h+abs(lean)*.20
+    COLLIDERS.append(("tree trunk",x,y,z+1.3,r,r,2.8))
     top=(x+lean,y,z+h)
     trunk=(.19,.106,.060)
     mesh.tube((x,y,z-.09),top,h*.043,h*.007,trunk,6,6)
@@ -177,6 +182,7 @@ def tree(mesh,x,y,h,pine):
             mesh.oval(*loc,size,size*.9,size*.83,c,2,n=8,m=4)
 
 def make_world():
+    rng.seed(791);SPRIGS.clear();COLLIDERS.clear()
     mesh=Mesh()
     nx,ny=183,110
     xs=np.linspace(-110,125,nx)
@@ -229,6 +235,7 @@ def make_world():
             mesh.box(x,side*1.37,(deck+z0)/2,.451,.23,max(.13,deck-z0),(.32,.29,.23),1)
     for side in (-1,1):
         yy=side*1.42
+        COLLIDERS.append(("bridge rail",0.,yy,deck+.35,9.8,.18,.78))
         for x in (-4.73,-3.2,-1.62,0,1.62,3.2,4.73):
             mesh.box(x,yy,deck+.31,.14,.13,.64,(.25,.142,.078),6)
         for z in (.28,.58):
@@ -251,7 +258,13 @@ def make_world():
             continue
         z=terrain(x,y)
         d=rng.uniform(.07,.70)
-        mesh.oval(x,y,z+.09,d,d*rng.uniform(.7,1.4),d*.58,(.27,.256,.216),1,n=6,m=3)
+        ry=d*rng.uniform(.7,1.4)
+        mesh.oval(x,y,z+.09,d,ry,d*.58,(.27,.256,.216),1,n=6,m=3)
+        COLLIDERS.append(("riverbank rock",x,y,z+.09,2*d,2*ry,1.16*d))
+    for x,lane,rx in ((39.15,0.,.48),):
+        y=route_y(x)+lane;z=climb(x)+.22
+        mesh.oval(x,y,z,rx,.45,.39,(.28,.253,.215),1,n=12,m=8)
+        COLLIDERS.append(("trail boulder",x,y,z,2*rx,.90,.78))
     for i in range(9200):
         x=rng.uniform(-103,117);y=rng.uniform(-16,32)
         if abs(x-river_center(y))<3.5 or abs(y-route_y(x))<1.37 or (-85<x<-17 and -6.32<y-route_y(x)<9):
@@ -267,12 +280,14 @@ def make_world():
     for x,label_side in ((-21,1),(59,1),(92,1)):
         y=route_y(x)+1.72;z=terrain(x,y)
         mesh.box(x,y,z+.70,.105,.11,1.4,(.29,.16,.075),6)
+        COLLIDERS.append(("trail sign",x+.17,y,z+.71,1.09,.14,1.55))
         mesh.box(x+.16,y,z+1.15,.81,.13,.21,(.25,.43,.34),6)
         mesh.tri((x+.56,y-.071,z+1.02),(x+.75,y-.071,z+1.15),(x+.56,y-.071,z+1.28),(.25,.43,.34),0,(0,-1,0))
     for i in range(11):
         x=91+i*.74;y=route_y(x)+2.08;z=terrain(x,y)
         mesh.box(x,y,z+.32,.10,.13,.72,(.30,.19,.107),6)
         mesh.box(x+.37,y,z+.63,.78,.09,.095,(.34,.21,.117),6)
+        COLLIDERS.append(("lookout fence",x+.35,y,z+.32,.80,.14,.78))
     water=Mesh()
     for j in range(236):
         y=-28+j*.46

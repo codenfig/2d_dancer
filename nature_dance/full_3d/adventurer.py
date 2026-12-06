@@ -142,7 +142,7 @@ class Adventurer:
         blink=math.exp(-((t%4.29-2.65)/.07)**2)
         return speech,blink
 
-    def draw(self,camera,light,eye,sun,hero,progress,t,dancing=False,heading=0.):
+    def draw(self,camera,light,eye,sun,hero,progress,t,dancing=False,heading=None):
         p=self.program
         frames=self.dance if dancing else self.frames
         count=len(frames)
@@ -152,7 +152,7 @@ class Adventurer:
         self.matrices[:len(motion)]=motion
         p["skin"].write(np.ascontiguousarray(self.matrices.transpose((0,2,1))).tobytes())
         # Model faces -Y in Blender; rotate to travel in +X along the road.
-        angle=heading if dancing else math.pi/2+.083*math.cos(hero[0]*.105)
+        angle=heading if heading is not None else math.pi/2+.083*math.cos(hero[0]*.105)
         c,s=math.cos(angle),math.sin(angle)
         m=np.array(((c,-s,0,hero[0]),(s,c,0,hero[1]),(0,0,1,hero[2]),(0,0,0,1)),dtype="f4")
         if dancing:

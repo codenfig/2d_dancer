@@ -6,6 +6,7 @@ import math
 import os
 import re
 import subprocess
+from tempfile import NamedTemporaryFile
 from pathlib import Path
 
 import moderngl
@@ -18,6 +19,7 @@ NATURE=SOURCE/"nature_dance"
 NATURE_3D=NATURE/"full_3d"
 sys.path.insert(0,str(NATURE_3D))
 import world
+from collision_tracks import CollisionTracks, moving_objects
 from adventurer import Adventurer
 from nature_assets import Nature
 DURATION=189.949
@@ -230,10 +232,18 @@ class Renderer:
         self.shader=ctx.program(vertex_shader=VS,fragment_shader=FS)
         self.sky=ctx.program(vertex_shader=SKY_V,fragment_shader=SKY_F)
         self.skyvao=ctx.vertex_array(self.sky,[])
-        glscene=ROOT/"world.npz"
+        self.tracks=CollisionTracks(NATURE_3D/"collision_tracks.npz")
+        glscene=ROOT/"world_collision.npz"
         if not glscene.is_file():
             terrain,water,needles=world.make_world()
-            np.savez(glscene,terrain=terrain,water=water,needles=needles)
+            with NamedTemporaryFile(dir=ROOT,suffix=".npz",delete=False) as cache:
+                temporary=Path(cache.name)
+                try:
+                    np.savez(cache,terrain=terrain,water=water,needles=needles)
+                    cache.close()
+                    temporary.replace(glscene)
+                finally:
+                    temporary.unlink(missing_ok=True)
         archive=np.load(glscene)
         terrain,water=archive["terrain"],archive["water"]
         data=np.load(NATURE_3D/"singer.npz")
@@ -303,7 +313,7 @@ class Renderer:
     def pose(self,matrices):
         self.poses[:len(matrices)]=matrices
         self.shader["pose"].write(np.ascontiguousarray(self.poses.transpose((0,2,1))).tobytes())
-    def motion(self,at,progress,t,heading=1,scale=1,tint=(1,1,1),singing=False):
+    def motion(self,at,progress,t,heading=0.,scale=1,tint=(1,1,1),singing=False):
         frame=round((progress%1.10)*24)%26
         p=self.actor_data[26+frame].copy()
         if singing:
@@ -319,7 +329,9 @@ class Renderer:
                         factor=(1.12+1.31*math.sin(math.pi*q)) if any(a in g for a in "aeiouy") else .83
             p[self.lip,:3,2]*=factor
         placed=np.eye(4,dtype="f4")
-        placed[0,0]=scale*heading;placed[1,1]=scale*heading;placed[2,2]=scale;placed[:3,3]=at
+        c,s=math.cos(heading),math.sin(heading)
+        placed[:3,:3]=scale*np.array(((c,-s,0),(s,c,0),(0,0,1)))
+        placed[:3,3]=at
         self.pose(placed@p)
         self.shader["characterTint"].value=tint
         self.singer.render()
@@ -333,7 +345,7 @@ class Renderer:
                 img=self.stills[i]
                 q=(t-a)/(b-a)
                 return img.crop((round(7+q*72),round(8+q*35),round(7+q*72)+WIDTH,round(8+q*35)+HEIGHT)).transpose(Image.Transpose.FLIP_TOP_BOTTOM).tobytes()
-        hero,progress=location(t)
+        hero,distance,bearing=self.tracks.pose("hero",t)
         eye,cam=camera(t,hero)
         self.fbo.use();self.fbo.clear(.58,.68,.77,1.,depth=1.)
         self.ctx.disable(moderngl.DEPTH_TEST)
@@ -349,62 +361,48 @@ class Renderer:
         s["sun"].value=tuple(SUN);s["eye"].value=tuple(eye)
         s["actorAt"].value=tuple(hero);s["characterTint"].value=(1,1,1)
         shadows=np.asarray([(900,900,0.,1.)]*4,dtype="f4")
-        if 3<t<43:
-            x=-81+1.43*(t-3);shadows[0]=(x,world.route_y(x)-4.8,world.climb(x),1.1)
-        if 21<t<57:
-            x=-25-1.15*(t-21);shadows[1]=(x,world.route_y(x)-3.02,world.climb(x),1.1)
-        if 84<t<102:
-            x=4.5+.69*(t-84);y=2.4+.47*math.sin(t*.41)
-            shadows[2]=(x,y,world.terrain(x,y),6.5)
-        if 113<t<134:
-            x=21.+1.32*(t-113);y=2.31+.72*math.sin(t*.45)
-            shadows[2]=(x,y,world.terrain(x,y),6.5)
-        for start,end,x0,y_lane in ((32,52,-36.5,1.12),(151,168,64.7,1.66)):
-            if start<=t<end:
-                x=x0+.51*(t-start)
-                shadows[3]=(x,world.route_y(x)+y_lane,world.climb(x),11.)
+        movers=list(moving_objects(t,location))
+        for name,x,y,z,*_ in movers:
+            if name.startswith("car"):
+                shadows[int(name[-1])]=(x,y,world.climb(x),1.1)
+        fox=next((pose for name in ("fox-0","fox-1") if (pose:=self.tracks.pose(name,t)) is not None),None)
+        dancer=next((pose for name in ("dancer-0","dancer-1") if (pose:=self.tracks.pose(name,t)) is not None),None)
+        if fox:
+            shadows[2]=(*fox[0],6.5)
+        if dancer:
+            shadows[3]=(*dancer[0],11.)
         s["movingShadows"].write(shadows.tobytes())
         self.mesh.render();self.water.render()
         self.nature.leaves(cam,eye,t)
-        if 3<t<43:
-            x=-81+1.43*(t-3)
-            if abs(x-hero[0])<22:
-                self.nature.vehicle(x,world.route_y(x)-5.02,world.climb(x)+.015,math.pi/2,t-3,1.43,(.47,.040,.032))
-        if 21<t<57:
-            x=-25-1.15*(t-21)
-            if abs(x-hero[0])<22:
-                self.nature.vehicle(x,world.route_y(x)-3.02,world.climb(x)+.015,-math.pi/2,t-21,1.15,(.040,.243,.288))
-        if 84<t<102:
-            x=4.5+.69*(t-84);y=2.4+.47*math.sin(t*.41)
-            if abs(x-hero[0])<15:
-                self.nature.fox(0,(t-84)*1.33,x,y,world.terrain(x,y)+.024,math.pi/2)
-        if 113<t<134:
-            x=21.+1.32*(t-113);y=2.31+.72*math.sin(t*.45)
-            if abs(x-hero[0])<14:
-                self.nature.fox(1,(t-113)*1.54,x,y,world.terrain(x,y)+.028,math.pi/2)
-        # Other road users occupy distinct lanes. The delivery robot yields at the market crossing.
-        if 27<t<63:
-            for i in range(3):
-                cx=-43+8*i+(.24 if i%2==0 else -.36)*(t-32)
-                if abs(hero[0]-cx)<15:
-                    yy=world.route_y(cx)+(.93 if i%2 else 1.49)
-                    self.motion((cx,yy,world.climb(cx)+.04),t*.39+i*.35,t,
-                                heading=-1 if i%2 else 1,scale=.93+i*.04,
-                                tint=((1.19,.72,.90),(.77,.83,1.32),(1.05,1.19,.65))[i])
-                    if i==0:
-                        self.static_actor(self.phone,(cx+.29,yy-.18,world.climb(cx)+1.22),-.37)
-            cx=location(57.3)[0][0]+1.2+.36*max(0,t-58.)
-            self.static_actor(self.robot,(cx,world.route_y(cx)-.78,world.climb(cx)+.03))
+        for name,x,y,z,*_ in movers:
+            if name=="robot":
+                self.static_actor(self.robot,(x,y,z-.35))
+            elif abs(x-hero[0])<22:
+                car=int(name[-1])
+                heading=(math.pi/2,-math.pi/2)[car]
+                tint=((.47,.040,.032),(.040,.243,.288))[car]
+                self.nature.vehicle(x,y,z-.735,heading,t-(3,21)[car],(1.43,1.15)[car],tint)
+        if fox and abs(fox[0][0]-hero[0])<15:
+            pos,travel,angle=fox
+            self.nature.fox(int(t>110),travel/.66,*pos,angle+math.pi/2)
+        for i in range(3):
+            pose=self.tracks.pose(f"market-{i}",t)
+            if pose is None or abs(hero[0]-pose[0][0])>=15:
+                continue
+            pos,travel,angle=pose
+            self.motion(pos,travel/.68,t,heading=angle,scale=.93+i*.04,
+                        tint=((1.19,.72,.90),(.77,.83,1.32),(1.05,1.19,.65))[i])
+            if i==0:
+                c,s=math.cos(angle),math.sin(angle)
+                self.static_actor(self.phone,pos+(.29*c+.18*s,.29*s-.18*c,1.18),angle-.37)
         if 75<t<101:
             y=2.5+2.6*math.sin(t*.52)
-            self.static_actor(self.drone,(world.river_center(y)+.8*math.sin(t*.76),y,1.38+.23*math.cos(t*1.1)),t*.47)
-            cx=-2.19
-            if abs(hero[0]-cx)<14:
-                self.motion((cx,1.06,world.climb(cx)+.05),.39,t,scale=.91,tint=(1.26,1.13,.78))
-        if 149<t<174:
-            cx=location(158.7)[0][0]+1.5+max(0,t-161.3)*.60
-            if abs(hero[0]-cx)<14:
-                self.motion((cx,world.route_y(cx)+1.0,world.climb(cx)+.025),max(0,t-160.4)*.68,t,heading=-1 if t<161.3 else 1,scale=.9,tint=(1.29,.83,1.14))
+            self.static_actor(self.drone,(world.river_center(y)+.8*math.sin(t*.76),y,2.50+.23*math.cos(t*1.1)),t*.47)
+        for name,scale,tint in (("bridge",.91,(1.26,1.13,.78)),("hiker",.90,(1.29,.83,1.14))):
+            pose=self.tracks.pose(name,t)
+            if pose is not None and abs(hero[0]-pose[0][0])<14:
+                pos,travel,angle=pose
+                self.motion(pos,travel/.68,t,heading=angle,scale=scale,tint=tint)
         for a,b,x0,y0,z0 in [(76.,89.,-12,5.5,4.3),(172.,186.,76,10.0,14.7)]:
             if a<t<b:
                 dt=t-a
@@ -413,15 +411,10 @@ class Renderer:
                     y=y0+.25*dt+i*.55
                     z=z0+.095*dt+.24*math.sin(t*.71+i*.9)
                     self.static_actor(self.birds[int(t*33+i*3)%16],(x,y,z),.28)
-        for start,end,x0,y_lane in ((32,52,-36.5,1.12),(151,168,64.7,1.66)):
-            if start<=t<end:
-                distance=(t-start)*.51
-                x=x0+distance
-                y=world.route_y(x)+y_lane
-                if abs(x-hero[0])<13:
-                    pos=(x,y,world.climb(x)+.025)
-                    self.adventurer.draw(cam,self.light,eye,SUN,pos,t-.19,t,dancing=True,heading=.25+.34*math.sin(t*1.20))
-        self.adventurer.draw(cam,self.light,eye,SUN,hero,progress,t)
+        if dancer and abs(dancer[0][0]-hero[0])<13:
+            self.adventurer.draw(cam,self.light,eye,SUN,dancer[0],t-.19,t,
+                                 dancing=True,heading=.25+.34*math.sin(t*1.20))
+        self.adventurer.draw(cam,self.light,eye,SUN,hero,distance/.85,t,heading=bearing+math.pi/2)
         self.adventurer.thought(t,cam,hero)
         return self.fbo.read(components=3,alignment=1)
 
